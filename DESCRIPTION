@@ -1,0 +1,43 @@
+Package: biovisatlas
+Type: Package
+Title: Publication-Ready Visualization for Multi-Omics Data
+Version: 0.1.0
+Authors@R: person("Hangzhe", "Sun", email = "feiyu0431@users.noreply.github.com", role = c("aut", "cre"))
+Description: A unified ggplot2-based toolkit for producing publication-ready figures
+    across multi-omics data. It provides a consistent visual theme and curated
+    journal-style color palettes (Nature, Science, Cell, NEJM, Lancet, JAMA, AAAS),
+    plus one-liner functions for volcano plots, MA plots, heatmaps, PCA/UMAP,
+    violin and dot plots, GO/KEGG enrichment plots, Kaplan-Meier survival curves,
+    Cox forest plots, and correlation heatmaps.
+License: MIT + file LICENSE
+URL: https://github.com/feiyu0431/BioVisAtlas
+BugReports: https://github.com/feiyu0431/BioVisAtlas/issues
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.1.0)
+Imports:
+    ggplot2 (>= 3.4.0),
+    dplyr,
+    tidyr,
+    tibble,
+    scales,
+    RColorBrewer,
+    stats,
+    grDevices,
+    utils
+Suggests:
+    survival,
+    survminer,
+    pheatmap,
+    ggrepel,
+    cowplot,
+    patchwork,
+    umap,
+    Rtsne,
+    ComplexHeatmap,
+    circlize,
+    clusterProfiler,
+    knitr,
+    rmarkdown
+RoxygenNote: 7.3.2

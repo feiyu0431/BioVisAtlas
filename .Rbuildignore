@@ -1,0 +1,11 @@
+^\.git$
+^\.github$
+^\.Rbuildignore$
+^\.gitignore$
+^python$
+^README\.md$
+^LICENSE$
+^figures$
+^.*\.png$
+^.*\.pdf$
+^.*\.svg$

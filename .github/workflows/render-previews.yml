@@ -1,0 +1,34 @@
+name: Render R figure previews
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'gallery/**'
+      - 'website/render_previews.py'
+      - '.github/workflows/render-previews.yml'
+permissions:
+  contents: read
+concurrency:
+  group: r-figure-previews-main
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install R plotting dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends r-base r-cran-ggplot2 r-cran-scales r-cran-ggrepel r-cran-circlize python3-pil fonts-dejavu-core
+          Rscript -e 'stopifnot(all(c("ggplot2","scales","ggrepel","circlize") %in% rownames(installed.packages())))'
+      - name: Render R scripts for all themes
+        run: /usr/bin/python3 website/render_previews.py
+      - name: Upload rendered figures
+        uses: actions/upload-artifact@v4
+        with:
+          name: real-r-figures
+          path: docs/previews

@@ -1,0 +1,217 @@
+sample,group,celltype,module,score
+S01,Control,Myeloid,Inflammation,0.3654
+S01,Control,Myeloid,Complement,0.3238
+S01,Control,Myeloid,Repair,0.2904
+S01,Control,Neutrophil,Inflammation,0.3877
+S01,Control,Neutrophil,Complement,0.3369
+S01,Control,Neutrophil,Repair,0.312
+S01,Control,Fibroblast,Inflammation,0.4892
+S01,Control,Fibroblast,Complement,0.3957
+S01,Control,Fibroblast,Repair,0.3386
+S01,Control,Endothelial,Inflammation,0.4493
+S01,Control,Endothelial,Complement,0.484
+S01,Control,Endothelial,Repair,0.437
+S01,Control,T cell,Inflammation,0.5324
+S01,Control,T cell,Complement,0.4697
+S01,Control,T cell,Repair,0.4729
+S01,Control,B cell,Inflammation,0.5243
+S01,Control,B cell,Complement,0.5096
+S01,Control,B cell,Repair,0.5288
+S02,Control,Myeloid,Inflammation,0.385
+S02,Control,Myeloid,Complement,0.2807
+S02,Control,Myeloid,Repair,0.2558
+S02,Control,Neutrophil,Inflammation,0.3943
+S02,Control,Neutrophil,Complement,0.429
+S02,Control,Neutrophil,Repair,0.2534
+S02,Control,Fibroblast,Inflammation,0.4411
+S02,Control,Fibroblast,Complement,0.345
+S02,Control,Fibroblast,Repair,0.3446
+S02,Control,Endothelial,Inflammation,0.4554
+S02,Control,Endothelial,Complement,0.4232
+S02,Control,Endothelial,Repair,0.3886
+S02,Control,T cell,Inflammation,0.5103
+S02,Control,T cell,Complement,0.4586
+S02,Control,T cell,Repair,0.3915
+S02,Control,B cell,Inflammation,0.5812
+S02,Control,B cell,Complement,0.5501
+S02,Control,B cell,Repair,0.5237
+S03,Control,Myeloid,Inflammation,0.2884
+S03,Control,Myeloid,Complement,0.332
+S03,Control,Myeloid,Repair,0.317
+S03,Control,Neutrophil,Inflammation,0.3488
+S03,Control,Neutrophil,Complement,0.3604
+S03,Control,Neutrophil,Repair,0.3253
+S03,Control,Fibroblast,Inflammation,0.5037
+S03,Control,Fibroblast,Complement,0.477
+S03,Control,Fibroblast,Repair,0.3034
+S03,Control,Endothelial,Inflammation,0.5698
+S03,Control,Endothelial,Complement,0.4034
+S03,Control,Endothelial,Repair,0.4492
+S03,Control,T cell,Inflammation,0.5488
+S03,Control,T cell,Complement,0.4402
+S03,Control,T cell,Repair,0.4697
+S03,Control,B cell,Inflammation,0.5457
+S03,Control,B cell,Complement,0.5422
+S03,Control,B cell,Repair,0.4992
+S04,Control,Myeloid,Inflammation,0.3979
+S04,Control,Myeloid,Complement,0.323
+S04,Control,Myeloid,Repair,0.2833
+S04,Control,Neutrophil,Inflammation,0.4338
+S04,Control,Neutrophil,Complement,0.3832
+S04,Control,Neutrophil,Repair,0.3593
+S04,Control,Fibroblast,Inflammation,0.4034
+S04,Control,Fibroblast,Complement,0.3582
+S04,Control,Fibroblast,Repair,0.3473
+S04,Control,Endothelial,Inflammation,0.4452
+S04,Control,Endothelial,Complement,0.4714
+S04,Control,Endothelial,Repair,0.449
+S04,Control,T cell,Inflammation,0.5038
+S04,Control,T cell,Complement,0.5372
+S04,Control,T cell,Repair,0.5047
+S04,Control,B cell,Inflammation,0.5597
+S04,Control,B cell,Complement,0.4871
+S04,Control,B cell,Repair,0.553
+S05,Control,Myeloid,Inflammation,0.3476
+S05,Control,Myeloid,Complement,0.325
+S05,Control,Myeloid,Repair,0.2764
+S05,Control,Neutrophil,Inflammation,0.3544
+S05,Control,Neutrophil,Complement,0.3013
+S05,Control,Neutrophil,Repair,0.3553
+S05,Control,Fibroblast,Inflammation,0.3987
+S05,Control,Fibroblast,Complement,0.5224
+S05,Control,Fibroblast,Repair,0.3266
+S05,Control,Endothelial,Inflammation,0.4197
+S05,Control,Endothelial,Complement,0.4604
+S05,Control,Endothelial,Repair,0.4712
+S05,Control,T cell,Inflammation,0.5126
+S05,Control,T cell,Complement,0.5029
+S05,Control,T cell,Repair,0.3763
+S05,Control,B cell,Inflammation,0.5229
+S05,Control,B cell,Complement,0.4771
+S05,Control,B cell,Repair,0.4142
+S06,Control,Myeloid,Inflammation,0.3547
+S06,Control,Myeloid,Complement,0.2303
+S06,Control,Myeloid,Repair,0.2371
+S06,Control,Neutrophil,Inflammation,0.3685
+S06,Control,Neutrophil,Complement,0.3267
+S06,Control,Neutrophil,Repair,0.3459
+S06,Control,Fibroblast,Inflammation,0.4422
+S06,Control,Fibroblast,Complement,0.4358
+S06,Control,Fibroblast,Repair,0.4001
+S06,Control,Endothelial,Inflammation,0.5156
+S06,Control,Endothelial,Complement,0.4399
+S06,Control,Endothelial,Repair,0.4221
+S06,Control,T cell,Inflammation,0.5305
+S06,Control,T cell,Complement,0.4857
+S06,Control,T cell,Repair,0.4341
+S06,Control,B cell,Inflammation,0.5367
+S06,Control,B cell,Complement,0.4873
+S06,Control,B cell,Repair,0.5069
+S07,Treatment,Myeloid,Inflammation,0.4062
+S07,Treatment,Myeloid,Complement,0.3535
+S07,Treatment,Myeloid,Repair,0.3235
+S07,Treatment,Neutrophil,Inflammation,0.4016
+S07,Treatment,Neutrophil,Complement,0.4592
+S07,Treatment,Neutrophil,Repair,0.3931
+S07,Treatment,Fibroblast,Inflammation,0.4555
+S07,Treatment,Fibroblast,Complement,0.4923
+S07,Treatment,Fibroblast,Repair,0.4076
+S07,Treatment,Endothelial,Inflammation,0.4737
+S07,Treatment,Endothelial,Complement,0.5408
+S07,Treatment,Endothelial,Repair,0.4485
+S07,Treatment,T cell,Inflammation,0.5536
+S07,Treatment,T cell,Complement,0.5416
+S07,Treatment,T cell,Repair,0.5557
+S07,Treatment,B cell,Inflammation,0.6108
+S07,Treatment,B cell,Complement,0.532
+S07,Treatment,B cell,Repair,0.5718
+S08,Treatment,Myeloid,Inflammation,0.3906
+S08,Treatment,Myeloid,Complement,0.4555
+S08,Treatment,Myeloid,Repair,0.35
+S08,Treatment,Neutrophil,Inflammation,0.3606
+S08,Treatment,Neutrophil,Complement,0.4343
+S08,Treatment,Neutrophil,Repair,0.4678
+S08,Treatment,Fibroblast,Inflammation,0.553
+S08,Treatment,Fibroblast,Complement,0.5332
+S08,Treatment,Fibroblast,Repair,0.3892
+S08,Treatment,Endothelial,Inflammation,0.5665
+S08,Treatment,Endothelial,Complement,0.4711
+S08,Treatment,Endothelial,Repair,0.479
+S08,Treatment,T cell,Inflammation,0.5191
+S08,Treatment,T cell,Complement,0.5142
+S08,Treatment,T cell,Repair,0.483
+S08,Treatment,B cell,Inflammation,0.6459
+S08,Treatment,B cell,Complement,0.612
+S08,Treatment,B cell,Repair,0.5611
+S09,Treatment,Myeloid,Inflammation,0.356
+S09,Treatment,Myeloid,Complement,0.3675
+S09,Treatment,Myeloid,Repair,0.3202
+S09,Treatment,Neutrophil,Inflammation,0.4848
+S09,Treatment,Neutrophil,Complement,0.4671
+S09,Treatment,Neutrophil,Repair,0.4323
+S09,Treatment,Fibroblast,Inflammation,0.4598
+S09,Treatment,Fibroblast,Complement,0.3504
+S09,Treatment,Fibroblast,Repair,0.3593
+S09,Treatment,Endothelial,Inflammation,0.5869
+S09,Treatment,Endothelial,Complement,0.4839
+S09,Treatment,Endothelial,Repair,0.44
+S09,Treatment,T cell,Inflammation,0.6357
+S09,Treatment,T cell,Complement,0.5906
+S09,Treatment,T cell,Repair,0.511
+S09,Treatment,B cell,Inflammation,0.5983
+S09,Treatment,B cell,Complement,0.5747
+S09,Treatment,B cell,Repair,0.5591
+S10,Treatment,Myeloid,Inflammation,0.474
+S10,Treatment,Myeloid,Complement,0.3969
+S10,Treatment,Myeloid,Repair,0.379
+S10,Treatment,Neutrophil,Inflammation,0.4968
+S10,Treatment,Neutrophil,Complement,0.3732
+S10,Treatment,Neutrophil,Repair,0.4202
+S10,Treatment,Fibroblast,Inflammation,0.4782
+S10,Treatment,Fibroblast,Complement,0.3594
+S10,Treatment,Fibroblast,Repair,0.3449
+S10,Treatment,Endothelial,Inflammation,0.4893
+S10,Treatment,Endothelial,Complement,0.5212
+S10,Treatment,Endothelial,Repair,0.4746
+S10,Treatment,T cell,Inflammation,0.5774
+S10,Treatment,T cell,Complement,0.618
+S10,Treatment,T cell,Repair,0.4592
+S10,Treatment,B cell,Inflammation,0.6089
+S10,Treatment,B cell,Complement,0.5922
+S10,Treatment,B cell,Repair,0.5205
+S11,Treatment,Myeloid,Inflammation,0.4111
+S11,Treatment,Myeloid,Complement,0.316
+S11,Treatment,Myeloid,Repair,0.4064
+S11,Treatment,Neutrophil,Inflammation,0.4227
+S11,Treatment,Neutrophil,Complement,0.5013
+S11,Treatment,Neutrophil,Repair,0.3887
+S11,Treatment,Fibroblast,Inflammation,0.5311
+S11,Treatment,Fibroblast,Complement,0.4579
+S11,Treatment,Fibroblast,Repair,0.4288
+S11,Treatment,Endothelial,Inflammation,0.5066
+S11,Treatment,Endothelial,Complement,0.5048
+S11,Treatment,Endothelial,Repair,0.4827
+S11,Treatment,T cell,Inflammation,0.5386
+S11,Treatment,T cell,Complement,0.535
+S11,Treatment,T cell,Repair,0.4856
+S11,Treatment,B cell,Inflammation,0.702
+S11,Treatment,B cell,Complement,0.5764
+S11,Treatment,B cell,Repair,0.6118
+S12,Treatment,Myeloid,Inflammation,0.4022
+S12,Treatment,Myeloid,Complement,0.3904
+S12,Treatment,Myeloid,Repair,0.2971
+S12,Treatment,Neutrophil,Inflammation,0.4321
+S12,Treatment,Neutrophil,Complement,0.4284
+S12,Treatment,Neutrophil,Repair,0.4534
+S12,Treatment,Fibroblast,Inflammation,0.4989
+S12,Treatment,Fibroblast,Complement,0.5153
+S12,Treatment,Fibroblast,Repair,0.4556
+S12,Treatment,Endothelial,Inflammation,0.5951
+S12,Treatment,Endothelial,Complement,0.4976
+S12,Treatment,Endothelial,Repair,0.5656
+S12,Treatment,T cell,Inflammation,0.5506
+S12,Treatment,T cell,Complement,0.5093
+S12,Treatment,T cell,Repair,0.4616
+S12,Treatment,B cell,Inflammation,0.7032
+S12,Treatment,B cell,Complement,0.6128
+S12,Treatment,B cell,Repair,0.5366

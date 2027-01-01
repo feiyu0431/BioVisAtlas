@@ -1,0 +1,13 @@
+term,module,direction,FDR,count
+GO term 1,Recruitment,Up,0.016162,31
+GO term 2,Recruitment,Down,0.038542,7
+GO term 3,Recruitment,Up,0.008716,10
+GO term 4,Recruitment,Down,0.025814,5
+GO term 5,Inflammation,Up,0.00384,33
+GO term 6,Inflammation,Down,0.036037,7
+GO term 7,Inflammation,Up,0.022173,8
+GO term 8,Inflammation,Down,0.015753,12
+GO term 9,Repair,Up,0.032843,25
+GO term 10,Repair,Down,0.00533,6
+GO term 11,Repair,Up,0.02777,8
+GO term 12,Repair,Down,0.043764,23

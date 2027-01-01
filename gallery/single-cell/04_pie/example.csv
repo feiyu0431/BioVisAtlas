@@ -1,0 +1,13 @@
+group,celltype,count
+Control,Myeloid,240
+Control,Neutrophil,210
+Control,Fibroblast,120
+Control,Endothelial,100
+Control,T cell,140
+Control,B cell,70
+Treatment,Myeloid,190
+Treatment,Neutrophil,250
+Treatment,Fibroblast,100
+Treatment,Endothelial,145
+Treatment,T cell,120
+Treatment,B cell,85

@@ -1,0 +1,1321 @@
+UMAP1,UMAP2,celltype,group
+4.1676,-0.676,Myeloid,Control
+4.4127,0.6114,Myeloid,Control
+2.9269,-0.8464,Myeloid,Control
+4.0703,-0.2056,Myeloid,Control
+3.9908,-0.5545,Myeloid,Control
+4.4837,0.5056,Myeloid,Control
+4.0363,0.7327,Myeloid,Control
+4.2571,-0.5585,Myeloid,Control
+4.2028,-0.6233,Myeloid,Control
+4.4831,-0.0325,Myeloid,Control
+3.8983,-0.4426,Myeloid,Control
+4.6724,-0.1004,Myeloid,Control
+3.7644,-0.2289,Myeloid,Control
+4.2928,0.2375,Myeloid,Control
+4.227,0.28,Myeloid,Control
+5.1779,-0.2642,Myeloid,Control
+3.7183,-0.529,Myeloid,Control
+4.3388,0.7338,Myeloid,Control
+3.9373,-0.5461,Myeloid,Control
+3.5465,0.4229,Myeloid,Control
+4.4088,0.3531,Myeloid,Control
+3.634,0.1509,Myeloid,Control
+4.0642,0.1421,Myeloid,Control
+4.4793,0.1453,Myeloid,Control
+4.3734,0.0439,Myeloid,Control
+4.159,0.4103,Myeloid,Control
+3.1986,-0.2078,Myeloid,Control
+3.7413,-0.4153,Myeloid,Control
+3.8487,0.9717,Myeloid,Control
+3.5238,0.6294,Myeloid,Control
+3.0744,-0.2177,Myeloid,Control
+4.0895,0.381,Myeloid,Control
+4.3912,0.5157,Myeloid,Control
+3.8082,-0.3005,Myeloid,Control
+4.4719,-0.1243,Myeloid,Control
+3.2984,-0.7366,Myeloid,Control
+3.4943,0.3232,Myeloid,Control
+4.0783,0.4488,Myeloid,Control
+3.765,0.1031,Myeloid,Control
+4.3441,-0.2011,Myeloid,Control
+4.2512,-0.4303,Myeloid,Control
+3.8003,-0.2481,Myeloid,Control
+3.3423,0.3165,Myeloid,Control
+3.7418,0.0081,Myeloid,Control
+4.2644,0.2902,Myeloid,Control
+4.366,-0.064,Myeloid,Control
+3.7672,-0.0518,Myeloid,Control
+3.072,-0.9406,Myeloid,Control
+3.2725,-0.6482,Myeloid,Control
+4.2199,-0.5886,Myeloid,Control
+3.792,0.8445,Myeloid,Control
+3.8041,0.4794,Myeloid,Control
+3.4865,-0.1335,Myeloid,Control
+3.4775,-0.2204,Myeloid,Control
+4.4622,-1.1228,Myeloid,Control
+4.2389,0.1545,Myeloid,Control
+3.6732,-0.9399,Myeloid,Control
+4.0397,-0.3442,Myeloid,Control
+4.128,0.0142,Myeloid,Control
+4.881,-0.1556,Myeloid,Control
+3.4371,0.1165,Myeloid,Control
+4.121,0.8835,Myeloid,Control
+4.4593,0.232,Myeloid,Control
+4.8048,-0.7727,Myeloid,Control
+3.6481,-0.6023,Myeloid,Control
+3.7856,-0.8948,Myeloid,Control
+4.3493,-0.1444,Myeloid,Control
+3.1911,-0.6601,Myeloid,Control
+4.1724,0.5448,Myeloid,Control
+5.0982,1.894,Myeloid,Control
+4.2279,-0.6432,Myeloid,Control
+2.8274,0.174,Myeloid,Control
+3.5529,-0.27,Myeloid,Control
+3.6633,-0.0915,Myeloid,Control
+4.5863,0.1021,Myeloid,Control
+3.9128,-0.6732,Myeloid,Control
+3.0789,-0.3161,Myeloid,Control
+3.9704,1.1492,Myeloid,Control
+4.0717,0.6388,Myeloid,Control
+3.7254,-0.7702,Myeloid,Control
+3.4692,-0.4714,Myeloid,Control
+5.1707,-0.5339,Myeloid,Control
+4.4612,-0.5869,Myeloid,Control
+4.5124,0.2502,Myeloid,Control
+3.9138,-0.0265,Myeloid,Control
+3.6399,0.2899,Myeloid,Control
+3.7498,-0.7966,Myeloid,Control
+3.2971,0.1122,Myeloid,Control
+4.8685,0.104,Myeloid,Control
+3.9347,0.1858,Myeloid,Control
+4.7183,0.1426,Myeloid,Control
+3.774,0.7191,Myeloid,Control
+4.2358,0.9982,Myeloid,Control
+4.1008,-0.7959,Myeloid,Control
+3.2475,1.0731,Myeloid,Control
+4.948,-0.1167,Myeloid,Control
+3.7892,0.9499,Myeloid,Control
+3.3911,-0.5816,Myeloid,Control
+4.3538,-0.2565,Myeloid,Control
+3.9972,-0.1062,Myeloid,Control
+4.1857,0.9149,Myeloid,Control
+4.0498,0.4186,Myeloid,Control
+2.8724,-0.0317,Myeloid,Control
+3.5362,-0.7922,Myeloid,Control
+3.517,-0.2172,Myeloid,Control
+4.5037,-0.8622,Myeloid,Control
+4.0168,-0.3147,Myeloid,Control
+3.8198,0.6518,Myeloid,Control
+4.296,0.8693,Myeloid,Control
+3.915,-0.4524,Myeloid,Control
+3.8769,0.1576,Myeloid,Treatment
+4.0971,-0.7049,Myeloid,Treatment
+4.0498,0.1483,Myeloid,Treatment
+5.3846,1.2199,Myeloid,Treatment
+3.5307,-0.1868,Myeloid,Treatment
+3.1951,-0.384,Myeloid,Treatment
+4.1736,0.7838,Myeloid,Treatment
+3.599,-0.4252,Myeloid,Treatment
+2.819,-0.1057,Myeloid,Treatment
+3.4157,-0.3441,Myeloid,Treatment
+3.5177,-0.0613,Myeloid,Treatment
+3.0332,-0.9536,Myeloid,Treatment
+5.1711,-0.8368,Myeloid,Treatment
+3.3968,1.194,Myeloid,Treatment
+5.5978,-0.7615,Myeloid,Treatment
+3.7975,0.222,Myeloid,Treatment
+4.9508,-0.6415,Myeloid,Treatment
+3.8651,0.5053,Myeloid,Treatment
+4.2391,-0.2445,Myeloid,Treatment
+3.9264,-0.8937,Myeloid,Treatment
+3.869,-0.1732,Myeloid,Treatment
+4.1277,-0.361,Myeloid,Treatment
+4.2593,0.6583,Myeloid,Treatment
+4.0855,0.2286,Myeloid,Treatment
+4.0292,0.0001,Myeloid,Treatment
+3.6031,0.2057,Myeloid,Treatment
+3.9465,1.3606,Myeloid,Treatment
+4.8653,0.2508,Myeloid,Treatment
+3.5803,-0.7231,Myeloid,Treatment
+4.6551,0.1708,Myeloid,Treatment
+4.2641,-1.134,Myeloid,Treatment
+4.5101,0.2954,Myeloid,Treatment
+3.3893,-0.3065,Myeloid,Treatment
+4.145,0.0341,Myeloid,Treatment
+3.8393,-0.0673,Myeloid,Treatment
+3.8614,0.0992,Myeloid,Treatment
+4.8093,-1.6683,Myeloid,Treatment
+3.8697,0.1147,Myeloid,Treatment
+4.1628,-0.2417,Myeloid,Treatment
+3.0338,0.2132,Myeloid,Treatment
+4.95,-0.997,Myeloid,Treatment
+4.4751,-0.2135,Myeloid,Treatment
+3.9663,-0.6844,Myeloid,Treatment
+3.816,0.845,Myeloid,Treatment
+4.3205,1.126,Myeloid,Treatment
+4.6476,0.2854,Myeloid,Treatment
+4.9592,0.2853,Myeloid,Treatment
+4.4554,-0.1928,Myeloid,Treatment
+4.0366,-0.4533,Myeloid,Treatment
+4.5443,-0.7659,Myeloid,Treatment
+4.4303,-0.1239,Myeloid,Treatment
+4.6442,0.4881,Myeloid,Treatment
+5.0014,0.475,Myeloid,Treatment
+3.1354,-0.0435,Myeloid,Treatment
+3.3554,-0.3369,Myeloid,Treatment
+4.8312,0.4144,Myeloid,Treatment
+3.6156,-0.6589,Myeloid,Treatment
+4.018,-0.7908,Myeloid,Treatment
+3.6309,0.2028,Myeloid,Treatment
+4.6354,0.3957,Myeloid,Treatment
+2.7398,0.1978,Myeloid,Treatment
+4.0396,0.269,Myeloid,Treatment
+4.8889,-1.3411,Myeloid,Treatment
+3.6749,0.3841,Myeloid,Treatment
+3.1301,0.9594,Myeloid,Treatment
+4.2026,0.5503,Myeloid,Treatment
+3.686,0.5289,Myeloid,Treatment
+4.5877,0.1514,Myeloid,Treatment
+4.1289,0.1757,Myeloid,Treatment
+3.5252,-0.0959,Myeloid,Treatment
+3.9161,0.2492,Myeloid,Treatment
+4.5499,-0.688,Myeloid,Treatment
+3.9312,0.9629,Myeloid,Treatment
+3.591,-0.5345,Myeloid,Treatment
+4.1113,0.5489,Myeloid,Treatment
+4.0063,0.8638,Myeloid,Treatment
+4.4712,0.5472,Myeloid,Treatment
+4.3048,1.513,Myeloid,Treatment
+3.8872,-1.3023,Myeloid,Treatment
+4.8823,-0.2975,Myeloid,Treatment
+4.0593,0.8512,Myeloid,Treatment
+3.1188,-0.8136,Myeloid,Treatment
+3.1193,-0.5162,Myeloid,Treatment
+4.2418,0.3407,Myeloid,Treatment
+4.152,-0.9183,Myeloid,Treatment
+2.7294,0.0353,Myeloid,Treatment
+3.7405,0.2986,Myeloid,Treatment
+4.3861,0.0899,Myeloid,Treatment
+4.4181,0.149,Myeloid,Treatment
+4.2915,-0.458,Myeloid,Treatment
+3.9012,0.1279,Myeloid,Treatment
+4.4513,-0.2559,Myeloid,Treatment
+4.2866,-0.1728,Myeloid,Treatment
+3.9354,0.5392,Myeloid,Treatment
+2.9038,-0.8427,Myeloid,Treatment
+3.1848,-1.5169,Myeloid,Treatment
+3.627,0.4871,Myeloid,Treatment
+3.8433,0.1286,Myeloid,Treatment
+4.5991,0.863,Myeloid,Treatment
+3.962,0.8798,Myeloid,Treatment
+4.0507,-0.5443,Myeloid,Treatment
+3.6731,-0.9623,Myeloid,Treatment
+3.5115,-0.2327,Myeloid,Treatment
+4.442,1.1185,Myeloid,Treatment
+3.2398,0.2553,Myeloid,Treatment
+3.4277,0.3086,Myeloid,Treatment
+3.9279,-1.1901,Myeloid,Treatment
+4.5106,-0.3933,Myeloid,Treatment
+3.7064,-0.6953,Myeloid,Treatment
+3.6401,0.2781,Myeloid,Treatment
+1.8959,2.8117,Neutrophil,Control
+2.1991,3.4565,Neutrophil,Control
+1.8115,1.6381,Neutrophil,Control
+2.587,2.3826,Neutrophil,Control
+2.613,2.8473,Neutrophil,Control
+1.9279,2.8248,Neutrophil,Control
+3.0731,3.9481,Neutrophil,Control
+2.0382,2.7022,Neutrophil,Control
+2.5919,2.0484,Neutrophil,Control
+2.1832,2.5813,Neutrophil,Control
+2.1726,2.0564,Neutrophil,Control
+1.1257,1.2506,Neutrophil,Control
+1.3854,2.2999,Neutrophil,Control
+1.8387,3.8573,Neutrophil,Control
+2.6083,1.9727,Neutrophil,Control
+2.1912,2.3335,Neutrophil,Control
+1.8436,2.7185,Neutrophil,Control
+2.3405,2.3776,Neutrophil,Control
+2.5851,1.8558,Neutrophil,Control
+2.0035,4.2866,Neutrophil,Control
+2.1227,3.5297,Neutrophil,Control
+2.0503,2.9756,Neutrophil,Control
+1.9688,2.4873,Neutrophil,Control
+1.5713,2.8778,Neutrophil,Control
+1.5317,3.0307,Neutrophil,Control
+2.5969,2.8363,Neutrophil,Control
+1.8426,2.8932,Neutrophil,Control
+1.8302,3.2062,Neutrophil,Control
+0.9927,2.3799,Neutrophil,Control
+0.9051,1.6263,Neutrophil,Control
+2.7501,3.1799,Neutrophil,Control
+1.6043,1.6214,Neutrophil,Control
+0.3695,2.2448,Neutrophil,Control
+3.3312,2.8808,Neutrophil,Control
+1.6922,2.9004,Neutrophil,Control
+1.1415,2.4048,Neutrophil,Control
+2.0547,2.5421,Neutrophil,Control
+2.4349,2.8221,Neutrophil,Control
+2.3676,2.1506,Neutrophil,Control
+2.4938,3.6569,Neutrophil,Control
+1.4664,2.0211,Neutrophil,Control
+2.7347,2.4737,Neutrophil,Control
+2.7721,2.3104,Neutrophil,Control
+2.8003,2.6835,Neutrophil,Control
+2.142,3.6151,Neutrophil,Control
+1.801,1.9863,Neutrophil,Control
+1.7533,2.8921,Neutrophil,Control
+1.1388,3.0124,Neutrophil,Control
+1.7037,3.3442,Neutrophil,Control
+0.6832,2.0868,Neutrophil,Control
+1.0724,2.061,Neutrophil,Control
+2.1362,2.4816,Neutrophil,Control
+1.8606,2.4946,Neutrophil,Control
+2.1119,1.9425,Neutrophil,Control
+2.3888,3.0288,Neutrophil,Control
+2.2118,2.9598,Neutrophil,Control
+2.163,3.9209,Neutrophil,Control
+1.9521,2.3985,Neutrophil,Control
+1.5856,1.9271,Neutrophil,Control
+1.3155,2.0204,Neutrophil,Control
+1.9611,2.8154,Neutrophil,Control
+2.0281,2.1005,Neutrophil,Control
+2.4951,3.0787,Neutrophil,Control
+1.9122,2.1737,Neutrophil,Control
+2.3016,2.7203,Neutrophil,Control
+1.2035,2.5539,Neutrophil,Control
+2.1441,2.0133,Neutrophil,Control
+2.1044,1.6524,Neutrophil,Control
+2.7349,3.4092,Neutrophil,Control
+1.8611,2.8343,Neutrophil,Control
+0.6745,1.8465,Neutrophil,Control
+1.8384,1.9012,Neutrophil,Control
+2.3929,3.8963,Neutrophil,Control
+1.3529,2.0537,Neutrophil,Control
+2.1295,3.6453,Neutrophil,Control
+1.3277,2.7599,Neutrophil,Control
+3.0017,1.5244,Neutrophil,Control
+1.2954,2.3227,Neutrophil,Control
+1.7137,3.1263,Neutrophil,Control
+2.1329,1.4444,Neutrophil,Control
+2.2835,2.2227,Neutrophil,Control
+2.7009,2.1901,Neutrophil,Control
+1.6499,2.9498,Neutrophil,Control
+2.4196,2.8893,Neutrophil,Control
+1.0729,2.9478,Neutrophil,Control
+1.4311,2.751,Neutrophil,Control
+1.2169,2.8882,Neutrophil,Control
+1.5564,1.7644,Neutrophil,Control
+2.3926,2.7551,Neutrophil,Control
+1.6623,3.5413,Neutrophil,Control
+1.7576,2.6189,Neutrophil,Control
+2.1479,2.1953,Neutrophil,Control
+2.2591,2.2513,Neutrophil,Control
+1.7736,3.4838,Neutrophil,Control
+1.4277,1.0298,Neutrophil,Control
+2.886,4.2551,Neutrophil,Control
+1.7771,1.3391,Neutrophil,Control
+1.8292,2.412,Neutrophil,Control
+1.8955,1.8744,Neutrophil,Control
+2.3188,2.939,Neutrophil,Control
+1.1781,3.0526,Neutrophil,Control
+3.129,2.7099,Neutrophil,Control
+1.8145,2.5058,Neutrophil,Control
+2.3384,1.4731,Neutrophil,Control
+2.0904,2.3443,Neutrophil,Control
+3.0163,2.4849,Neutrophil,Control
+2.9173,1.8806,Neutrophil,Control
+2.323,2.8057,Neutrophil,Control
+1.522,2.7134,Neutrophil,Control
+2.6669,2.3876,Neutrophil,Control
+1.0694,2.5867,Neutrophil,Treatment
+1.5037,2.3756,Neutrophil,Treatment
+1.9551,1.4894,Neutrophil,Treatment
+1.1114,2.9114,Neutrophil,Treatment
+1.7125,0.931,Neutrophil,Treatment
+2.4317,2.7751,Neutrophil,Treatment
+1.6074,1.7421,Neutrophil,Treatment
+2.4597,2.8252,Neutrophil,Treatment
+3.3104,2.8712,Neutrophil,Treatment
+2.2132,2.4896,Neutrophil,Treatment
+2.4492,3.0044,Neutrophil,Treatment
+2.6884,2.2592,Neutrophil,Treatment
+1.7605,2.2867,Neutrophil,Treatment
+2.4349,3.572,Neutrophil,Treatment
+1.7476,2.322,Neutrophil,Treatment
+2.1727,2.4383,Neutrophil,Treatment
+2.5236,1.1344,Neutrophil,Treatment
+1.5453,2.0895,Neutrophil,Treatment
+0.7238,1.9717,Neutrophil,Treatment
+1.4967,2.4674,Neutrophil,Treatment
+2.6121,2.4388,Neutrophil,Treatment
+1.4331,2.5611,Neutrophil,Treatment
+2.577,1.9637,Neutrophil,Treatment
+1.4992,2.9611,Neutrophil,Treatment
+1.8782,3.0189,Neutrophil,Treatment
+1.9925,3.0542,Neutrophil,Treatment
+1.4307,2.5902,Neutrophil,Treatment
+1.8841,1.8077,Neutrophil,Treatment
+1.1401,3.0438,Neutrophil,Treatment
+1.807,1.9336,Neutrophil,Treatment
+1.9471,3.3313,Neutrophil,Treatment
+0.7456,1.6253,Neutrophil,Treatment
+1.4924,3.5478,Neutrophil,Treatment
+2.1554,3.0968,Neutrophil,Treatment
+1.3729,1.8704,Neutrophil,Treatment
+2.2463,2.636,Neutrophil,Treatment
+2.3018,2.4761,Neutrophil,Treatment
+2.153,2.7009,Neutrophil,Treatment
+2.4278,3.1226,Neutrophil,Treatment
+1.1091,1.1374,Neutrophil,Treatment
+2.551,3.3701,Neutrophil,Treatment
+1.4387,1.3892,Neutrophil,Treatment
+2.0545,3.2031,Neutrophil,Treatment
+2.9887,2.9337,Neutrophil,Treatment
+1.7956,2.0175,Neutrophil,Treatment
+2.0063,2.4036,Neutrophil,Treatment
+1.4417,3.9298,Neutrophil,Treatment
+2.9818,3.3365,Neutrophil,Treatment
+1.4935,3.1538,Neutrophil,Treatment
+2.3518,2.8857,Neutrophil,Treatment
+2.6873,3.0111,Neutrophil,Treatment
+2.407,3.0121,Neutrophil,Treatment
+2.1874,1.4387,Neutrophil,Treatment
+2.046,2.2366,Neutrophil,Treatment
+1.2961,3.6913,Neutrophil,Treatment
+2.9509,3.4816,Neutrophil,Treatment
+2.1404,3.476,Neutrophil,Treatment
+2.0066,2.7299,Neutrophil,Treatment
+1.3986,2.8561,Neutrophil,Treatment
+2.0332,1.7514,Neutrophil,Treatment
+1.9718,2.5463,Neutrophil,Treatment
+2.9887,3.1793,Neutrophil,Treatment
+2.0063,2.7598,Neutrophil,Treatment
+2.0243,2.4662,Neutrophil,Treatment
+1.4047,2.4999,Neutrophil,Treatment
+1.5896,1.7854,Neutrophil,Treatment
+2.2812,2.8524,Neutrophil,Treatment
+1.0173,2.5183,Neutrophil,Treatment
+2.5476,3.2866,Neutrophil,Treatment
+2.5642,2.6234,Neutrophil,Treatment
+1.5352,1.8937,Neutrophil,Treatment
+2.1895,2.8446,Neutrophil,Treatment
+2.708,3.3131,Neutrophil,Treatment
+1.9273,1.7893,Neutrophil,Treatment
+1.8245,2.7393,Neutrophil,Treatment
+1.8889,2.2224,Neutrophil,Treatment
+2.1391,2.2705,Neutrophil,Treatment
+1.6546,2.8005,Neutrophil,Treatment
+1.7789,2.7567,Neutrophil,Treatment
+2.1503,1.8574,Neutrophil,Treatment
+1.7353,3.5326,Neutrophil,Treatment
+1.3609,1.2223,Neutrophil,Treatment
+0.976,2.617,Neutrophil,Treatment
+2.017,2.5216,Neutrophil,Treatment
+2.6678,0.8607,Neutrophil,Treatment
+2.2178,3.613,Neutrophil,Treatment
+1.3797,2.3512,Neutrophil,Treatment
+1.5859,2.0168,Neutrophil,Treatment
+1.8206,3.5259,Neutrophil,Treatment
+3.0106,2.3797,Neutrophil,Treatment
+3.0478,2.6212,Neutrophil,Treatment
+2.9645,2.5374,Neutrophil,Treatment
+2.0721,2.8356,Neutrophil,Treatment
+3.7484,3.1514,Neutrophil,Treatment
+1.611,3.2279,Neutrophil,Treatment
+1.801,2.2797,Neutrophil,Treatment
+2.4997,2.6183,Neutrophil,Treatment
+2.1532,2.6072,Neutrophil,Treatment
+2.1851,2.8743,Neutrophil,Treatment
+0.9347,3.0313,Neutrophil,Treatment
+1.4599,1.6606,Neutrophil,Treatment
+1.9679,2.6527,Neutrophil,Treatment
+1.6186,3.1382,Neutrophil,Treatment
+1.2618,2.3336,Neutrophil,Treatment
+1.6783,2.5678,Neutrophil,Treatment
+2.1534,1.9429,Neutrophil,Treatment
+2.3984,2.639,Neutrophil,Treatment
+0.9594,1.325,Neutrophil,Treatment
+1.9932,2.4544,Neutrophil,Treatment
+1.9431,2.5799,Neutrophil,Treatment
+-1.8759,3.214,Fibroblast,Control
+-2.6111,1.8363,Fibroblast,Control
+-2.6013,2.7859,Fibroblast,Control
+-1.3153,2.3177,Fibroblast,Control
+-3.3759,1.4905,Fibroblast,Control
+-2.4582,2.2356,Fibroblast,Control
+-2.2246,2.6232,Fibroblast,Control
+-2.1715,3.2801,Fibroblast,Control
+-2.3718,2.0376,Fibroblast,Control
+-1.7366,1.5999,Fibroblast,Control
+-1.7857,2.6647,Fibroblast,Control
+-2.0811,3.6305,Fibroblast,Control
+-2.3422,3.9373,Fibroblast,Control
+-2.124,1.768,Fibroblast,Control
+-1.9615,1.8985,Fibroblast,Control
+-2.4135,2.8561,Fibroblast,Control
+-1.6944,2.1937,Fibroblast,Control
+-1.4569,3.3505,Fibroblast,Control
+-1.21,2.9422,Fibroblast,Control
+-1.2501,1.3756,Fibroblast,Control
+-2.1748,2.0345,Fibroblast,Control
+-1.9344,2.2266,Fibroblast,Control
+-2.0914,3.8215,Fibroblast,Control
+-2.0933,2.867,Fibroblast,Control
+-2.1277,2.6473,Fibroblast,Control
+-1.9967,2.8895,Fibroblast,Control
+-1.3591,3.6689,Fibroblast,Control
+-1.8297,2.9813,Fibroblast,Control
+-2.633,2.541,Fibroblast,Control
+-1.4828,3.161,Fibroblast,Control
+-1.8836,3.1742,Fibroblast,Control
+-1.7301,3.3783,Fibroblast,Control
+-1.8409,2.3669,Fibroblast,Control
+-1.8153,0.6932,Fibroblast,Control
+-1.7894,0.2266,Fibroblast,Control
+-2.9479,2.8917,Fibroblast,Control
+-1.7374,1.8425,Fibroblast,Control
+-2.3917,3.4889,Fibroblast,Control
+-2.2662,4.056,Fibroblast,Control
+-2.0011,2.8633,Fibroblast,Control
+-1.1107,2.6832,Fibroblast,Control
+-2.5513,2.5268,Fibroblast,Control
+-2.0196,1.711,Fibroblast,Control
+-2.1407,2.1157,Fibroblast,Control
+-1.4916,2.6206,Fibroblast,Control
+-2.1555,2.5291,Fibroblast,Control
+-1.8773,2.999,Fibroblast,Control
+-2.5498,1.921,Fibroblast,Control
+-1.3924,2.3301,Fibroblast,Control
+-2.7793,2.8866,Fibroblast,Control
+-1.7451,1.6031,Fibroblast,Control
+-1.8738,3.0762,Fibroblast,Control
+-1.7941,3.0089,Fibroblast,Control
+-2.7723,2.8133,Fibroblast,Control
+-2.1664,2.2843,Fibroblast,Control
+-1.5212,3.5596,Fibroblast,Control
+-1.0131,3.4527,Fibroblast,Control
+-2.0604,2.8273,Fibroblast,Control
+-1.5782,2.6768,Fibroblast,Control
+-1.9281,3.1335,Fibroblast,Control
+-2.0326,2.124,Fibroblast,Control
+-2.228,3.0101,Fibroblast,Control
+-1.9984,2.8192,Fibroblast,Control
+-1.6315,2.3544,Fibroblast,Control
+-1.5841,2.8443,Fibroblast,Control
+-2.6791,3.5356,Fibroblast,Control
+-2.2754,1.5223,Fibroblast,Control
+-2.5748,1.9344,Fibroblast,Control
+-1.9713,2.4201,Fibroblast,Control
+-2.1853,3.0009,Fibroblast,Control
+-1.8131,2.8035,Fibroblast,Control
+-1.7746,2.9986,Fibroblast,Control
+-3.1594,2.3612,Fibroblast,Control
+-3.1991,2.6215,Fibroblast,Control
+-2.0025,3.2777,Fibroblast,Control
+-1.3468,2.7299,Fibroblast,Control
+-2.2752,2.9134,Fibroblast,Control
+-2.2904,2.5972,Fibroblast,Control
+-1.4576,2.2355,Fibroblast,Control
+-1.5569,3.0384,Fibroblast,Control
+-2.5251,3.2311,Fibroblast,Control
+-1.6158,2.6643,Fibroblast,Control
+-2.4193,2.0396,Fibroblast,Control
+-2.2957,2.9508,Fibroblast,Control
+-2.5256,2.8825,Fibroblast,Control
+-2.683,2.4654,Fibroblast,Control
+-1.9397,4.1874,Fibroblast,Control
+-2.7575,3.5549,Fibroblast,Control
+-1.9176,2.8653,Fibroblast,Control
+-1.9349,2.8871,Fibroblast,Control
+-2.0845,3.5432,Fibroblast,Control
+-2.2511,3.334,Fibroblast,Control
+-2.3544,2.5589,Fibroblast,Control
+-2.5896,2.8938,Fibroblast,Control
+-1.2052,2.5478,Fibroblast,Control
+-2.1083,1.8736,Fibroblast,Control
+-2.1261,1.5628,Fibroblast,Control
+-2.5021,2.7455,Fibroblast,Control
+-1.2745,4.4241,Fibroblast,Control
+-2.3226,3.531,Fibroblast,Control
+-1.8659,2.4998,Fibroblast,Control
+-1.7621,2.6383,Fibroblast,Control
+-1.9393,2.3327,Fibroblast,Control
+-2.769,1.5947,Fibroblast,Control
+-1.6407,2.4182,Fibroblast,Control
+-2.3278,2.6036,Fibroblast,Control
+-1.5628,2.7153,Fibroblast,Control
+-2.3608,3.3952,Fibroblast,Control
+-1.1314,2.9195,Fibroblast,Control
+-1.4645,3.4054,Fibroblast,Control
+-1.3784,2.9972,Fibroblast,Treatment
+-1.6709,2.9359,Fibroblast,Treatment
+-2.6035,3.0535,Fibroblast,Treatment
+-2.7457,2.0816,Fibroblast,Treatment
+-1.283,3.1442,Fibroblast,Treatment
+-1.1819,2.4215,Fibroblast,Treatment
+-2.6337,2.4418,Fibroblast,Treatment
+-1.9439,2.6494,Fibroblast,Treatment
+-1.3765,2.3633,Fibroblast,Treatment
+-1.8064,1.9555,Fibroblast,Treatment
+-1.7523,2.6001,Fibroblast,Treatment
+-2.4124,2.4448,Fibroblast,Treatment
+-2.1013,2.4225,Fibroblast,Treatment
+-1.0258,2.5341,Fibroblast,Treatment
+-2.1341,1.2347,Fibroblast,Treatment
+-2.4918,2.4271,Fibroblast,Treatment
+-2.3772,3.4962,Fibroblast,Treatment
+-2.0907,3.4356,Fibroblast,Treatment
+-1.9661,2.6223,Fibroblast,Treatment
+-2.0488,2.6005,Fibroblast,Treatment
+-1.0547,1.0903,Fibroblast,Treatment
+-3.1009,2.245,Fibroblast,Treatment
+-1.992,3.0466,Fibroblast,Treatment
+-1.7398,2.3483,Fibroblast,Treatment
+-1.4395,3.2677,Fibroblast,Treatment
+-1.8988,3.2238,Fibroblast,Treatment
+-1.85,2.2331,Fibroblast,Treatment
+-1.6162,2.67,Fibroblast,Treatment
+-1.9993,3.5555,Fibroblast,Treatment
+-3.348,1.6766,Fibroblast,Treatment
+-2.6529,2.362,Fibroblast,Treatment
+-2.14,1.6183,Fibroblast,Treatment
+-2.5418,2.0385,Fibroblast,Treatment
+-0.6484,3.7692,Fibroblast,Treatment
+-2.2265,2.3617,Fibroblast,Treatment
+-2.6321,1.3578,Fibroblast,Treatment
+-2.0643,1.9495,Fibroblast,Treatment
+-2.0467,1.5579,Fibroblast,Treatment
+-2.4191,2.6947,Fibroblast,Treatment
+-1.7986,2.8694,Fibroblast,Treatment
+-2.7263,3.1536,Fibroblast,Treatment
+-2.4401,3.0094,Fibroblast,Treatment
+-2.0059,1.7034,Fibroblast,Treatment
+-2.1739,2.8356,Fibroblast,Treatment
+-1.6629,2.5064,Fibroblast,Treatment
+-1.1575,3.253,Fibroblast,Treatment
+-2.1412,3.0857,Fibroblast,Treatment
+-0.9364,3.8724,Fibroblast,Treatment
+-2.6754,1.9958,Fibroblast,Treatment
+-1.1833,1.9102,Fibroblast,Treatment
+-2.7274,2.2821,Fibroblast,Treatment
+-1.7689,2.5315,Fibroblast,Treatment
+-2.3578,2.1598,Fibroblast,Treatment
+-2.3918,2.0264,Fibroblast,Treatment
+-0.7451,2.7915,Fibroblast,Treatment
+-1.5123,2.2802,Fibroblast,Treatment
+-2.1023,2.1343,Fibroblast,Treatment
+-3.4584,1.7024,Fibroblast,Treatment
+-2.9958,1.1357,Fibroblast,Treatment
+-2.6574,3.4593,Fibroblast,Treatment
+-2.0244,3.4369,Fibroblast,Treatment
+-1.774,3.1067,Fibroblast,Treatment
+-2.4955,2.9386,Fibroblast,Treatment
+-1.5992,2.2233,Fibroblast,Treatment
+-1.6923,2.9661,Fibroblast,Treatment
+-2.3023,1.8683,Fibroblast,Treatment
+-2.6513,2.6543,Fibroblast,Treatment
+-1.8201,2.0829,Fibroblast,Treatment
+-1.9854,2.9689,Fibroblast,Treatment
+-1.66,3.6068,Fibroblast,Treatment
+-1.2977,1.9472,Fibroblast,Treatment
+-1.074,2.2529,Fibroblast,Treatment
+-1.4253,2.6423,Fibroblast,Treatment
+-2.2267,1.4231,Fibroblast,Treatment
+-2.0944,1.5845,Fibroblast,Treatment
+-1.468,3.584,Fibroblast,Treatment
+-2.4383,2.7944,Fibroblast,Treatment
+-2.399,2.1896,Fibroblast,Treatment
+-1.574,2.573,Fibroblast,Treatment
+-1.0432,2.2846,Fibroblast,Treatment
+-1.4504,2.6614,Fibroblast,Treatment
+-1.5623,2.3074,Fibroblast,Treatment
+-2.0273,2.523,Fibroblast,Treatment
+-2.4598,3.0284,Fibroblast,Treatment
+-1.6424,2.9839,Fibroblast,Treatment
+-1.1547,3.5402,Fibroblast,Treatment
+-2.2062,2.8406,Fibroblast,Treatment
+-2.343,2.6133,Fibroblast,Treatment
+-2.3299,3.6511,Fibroblast,Treatment
+-1.8,2.4564,Fibroblast,Treatment
+-1.3435,1.1872,Fibroblast,Treatment
+-3.1078,3.1154,Fibroblast,Treatment
+-1.9667,2.7609,Fibroblast,Treatment
+-2.7295,2.583,Fibroblast,Treatment
+-0.8981,3.1338,Fibroblast,Treatment
+-1.9067,2.3127,Fibroblast,Treatment
+-2.217,1.2141,Fibroblast,Treatment
+-1.8583,3.1476,Fibroblast,Treatment
+-2.8666,2.1682,Fibroblast,Treatment
+-2.6366,1.9706,Fibroblast,Treatment
+-1.9706,1.2432,Fibroblast,Treatment
+-1.6622,3.0881,Fibroblast,Treatment
+-2.1381,0.9856,Fibroblast,Treatment
+-2.548,3.3995,Fibroblast,Treatment
+-3.5279,2.3722,Fibroblast,Treatment
+-2.649,3.121,Fibroblast,Treatment
+-2.3713,2.8606,Fibroblast,Treatment
+-1.689,3.7916,Fibroblast,Treatment
+-2.1116,2.8425,Fibroblast,Treatment
+-2.8168,3.3718,Fibroblast,Treatment
+-4.4183,-0.3645,Endothelial,Control
+-4.0122,-1.0159,Endothelial,Control
+-3.8742,0.6289,Endothelial,Control
+-3.8389,-1.0328,Endothelial,Control
+-4.0681,0.4823,Endothelial,Control
+-5.0329,-0.6986,Endothelial,Control
+-3.5179,0.1756,Endothelial,Control
+-3.7734,1.2087,Endothelial,Control
+-3.7423,0.4276,Endothelial,Control
+-2.5091,-0.139,Endothelial,Control
+-4.4388,0.2781,Endothelial,Control
+-3.7586,-0.3424,Endothelial,Control
+-4.5678,1.5014,Endothelial,Control
+-3.8202,-0.476,Endothelial,Control
+-3.4962,-0.0709,Endothelial,Control
+-4.1391,0.3655,Endothelial,Control
+-4.7105,0.2292,Endothelial,Control
+-2.9479,0.303,Endothelial,Control
+-4.2069,-0.3296,Endothelial,Control
+-4.2257,-0.1651,Endothelial,Control
+-4.2078,0.5956,Endothelial,Control
+-4.9533,0.5603,Endothelial,Control
+-4.2088,0.245,Endothelial,Control
+-4.6198,0.8636,Endothelial,Control
+-3.3149,0.6237,Endothelial,Control
+-4.8331,0.5389,Endothelial,Control
+-3.7773,-1.0434,Endothelial,Control
+-4.0134,0.2369,Endothelial,Control
+-3.6942,0.1152,Endothelial,Control
+-3.8398,0.9578,Endothelial,Control
+-3.3257,-1.8636,Endothelial,Control
+-4.1746,-0.107,Endothelial,Control
+-4.9637,0.0612,Endothelial,Control
+-3.3132,-0.7063,Endothelial,Control
+-3.815,-0.5953,Endothelial,Control
+-4.3696,0.9603,Endothelial,Control
+-4.2984,0.3004,Endothelial,Control
+-5.0292,1.2105,Endothelial,Control
+-3.6685,-0.1186,Endothelial,Control
+-3.6834,-0.9164,Endothelial,Control
+-3.3496,-0.2106,Endothelial,Control
+-4.1122,-0.3196,Endothelial,Control
+-4.3194,0.4515,Endothelial,Control
+-3.8593,0.4236,Endothelial,Control
+-4.0048,0.3336,Endothelial,Control
+-4.2304,1.4493,Endothelial,Control
+-4.8624,0.8196,Endothelial,Control
+-3.2477,-0.5539,Endothelial,Control
+-2.7739,0.6471,Endothelial,Control
+-3.4659,0.0182,Endothelial,Control
+-4.1195,-0.1361,Endothelial,Control
+-3.7852,0.9108,Endothelial,Control
+-3.9003,-0.5924,Endothelial,Control
+-3.5466,0.5987,Endothelial,Control
+-3.6399,0.4846,Endothelial,Control
+-4.149,-0.6038,Endothelial,Control
+-4.4775,-1.0631,Endothelial,Control
+-3.8697,-0.0542,Endothelial,Control
+-4.242,-1.9212,Endothelial,Control
+-4.686,0.7285,Endothelial,Control
+-4.3655,0.2344,Endothelial,Control
+-4.7649,0.9352,Endothelial,Control
+-4.0792,0.1885,Endothelial,Control
+-2.7208,0.9857,Endothelial,Control
+-4.1686,-0.3856,Endothelial,Control
+-4.179,0.3314,Endothelial,Control
+-4.0579,-0.2569,Endothelial,Control
+-3.1931,-0.0742,Endothelial,Control
+-2.7352,0.059,Endothelial,Control
+-3.0181,0.2323,Endothelial,Control
+-3.4704,-0.471,Endothelial,Control
+-4.4696,0.2988,Endothelial,Control
+-3.4563,0.0262,Endothelial,Control
+-4.7075,-0.8842,Endothelial,Control
+-4.7849,-1.149,Endothelial,Control
+-3.9398,0.7313,Endothelial,Control
+-4.0074,-1.4693,Endothelial,Control
+-4.1049,-0.1058,Endothelial,Control
+-2.8472,-0.9471,Endothelial,Control
+-4.2149,1.1088,Endothelial,Control
+-3.7525,0.3662,Endothelial,Control
+-3.937,0.2145,Endothelial,Control
+-3.5723,-0.5262,Endothelial,Control
+-3.5171,-0.8925,Endothelial,Control
+-3.8194,0.1162,Endothelial,Control
+-4.339,-0.0147,Endothelial,Control
+-4.3424,-0.6966,Endothelial,Control
+-4.1945,-0.7176,Endothelial,Control
+-3.8225,-0.7476,Endothelial,Control
+-3.6084,-0.768,Endothelial,Control
+-4.3115,-0.406,Endothelial,Control
+-3.2712,0.2147,Endothelial,Control
+-4.1165,0.3242,Endothelial,Control
+-5.159,-0.028,Endothelial,Control
+-2.9014,0.086,Endothelial,Control
+-3.9626,0.3563,Endothelial,Control
+-3.5074,-1.2984,Endothelial,Control
+-4.9253,0.1367,Endothelial,Control
+-4.3932,0.8528,Endothelial,Control
+-4.1733,-1.2574,Endothelial,Control
+-4.6974,-1.7873,Endothelial,Control
+-4.1288,-0.1224,Endothelial,Control
+-4.2335,0.7013,Endothelial,Control
+-3.3408,-0.1108,Endothelial,Control
+-5.1741,0.4012,Endothelial,Control
+-3.6946,0.2011,Endothelial,Control
+-3.4602,-0.7571,Endothelial,Control
+-2.8952,-0.6236,Endothelial,Control
+-3.5879,-1.0968,Endothelial,Control
+-4.5116,0.9856,Endothelial,Control
+-4.1435,0.5459,Endothelial,Treatment
+-3.8697,-0.0682,Endothelial,Treatment
+-3.2499,-0.1538,Endothelial,Treatment
+-4.9794,-0.5221,Endothelial,Treatment
+-3.6968,0.2571,Endothelial,Treatment
+-4.8619,-0.4708,Endothelial,Treatment
+-4.3199,-0.2376,Endothelial,Treatment
+-4.7568,-0.4084,Endothelial,Treatment
+-4.4007,0.5015,Endothelial,Treatment
+-3.555,-0.0948,Endothelial,Treatment
+-4.2156,0.091,Endothelial,Treatment
+-4.4491,-0.7454,Endothelial,Treatment
+-4.5171,-0.4126,Endothelial,Treatment
+-4.6399,0.1053,Endothelial,Treatment
+-3.5987,-1.0316,Endothelial,Treatment
+-3.9862,-0.143,Endothelial,Treatment
+-3.8122,-0.0084,Endothelial,Treatment
+-4.7995,-0.8206,Endothelial,Treatment
+-3.9838,0.6687,Endothelial,Treatment
+-5.2178,0.2247,Endothelial,Treatment
+-3.3457,-0.0995,Endothelial,Treatment
+-3.6974,-0.457,Endothelial,Treatment
+-4.0657,-1.0536,Endothelial,Treatment
+-5.2894,0.6128,Endothelial,Treatment
+-4.5417,-0.2961,Endothelial,Treatment
+-4.7625,-0.9165,Endothelial,Treatment
+-4.0956,-0.4742,Endothelial,Treatment
+-3.7921,0.2941,Endothelial,Treatment
+-3.8235,0.1551,Endothelial,Treatment
+-3.1322,-0.6939,Endothelial,Treatment
+-4.0302,0.7362,Endothelial,Treatment
+-3.3045,-0.9241,Endothelial,Treatment
+-4.1718,0.8828,Endothelial,Treatment
+-3.7206,0.1269,Endothelial,Treatment
+-4.1197,-0.2495,Endothelial,Treatment
+-3.8415,-0.164,Endothelial,Treatment
+-4.0234,0.0511,Endothelial,Treatment
+-4.3729,0.3459,Endothelial,Treatment
+-2.3972,-1.155,Endothelial,Treatment
+-3.8218,-0.4941,Endothelial,Treatment
+-3.6824,0.0303,Endothelial,Treatment
+-3.581,0.7641,Endothelial,Treatment
+-3.8942,0.7358,Endothelial,Treatment
+-5.2894,1.0338,Endothelial,Treatment
+-3.7937,0.7006,Endothelial,Treatment
+-4.6709,-0.54,Endothelial,Treatment
+-3.9197,-0.0111,Endothelial,Treatment
+-3.8443,0.7049,Endothelial,Treatment
+-4.9709,0.633,Endothelial,Treatment
+-3.9954,-0.1325,Endothelial,Treatment
+-4.8091,0.327,Endothelial,Treatment
+-5.3278,0.4215,Endothelial,Treatment
+-4.8207,0.0347,Endothelial,Treatment
+-4.0655,0.7602,Endothelial,Treatment
+-4.0983,-0.4512,Endothelial,Treatment
+-4.2786,0.8274,Endothelial,Treatment
+-3.705,-0.2507,Endothelial,Treatment
+-4.13,-1.0187,Endothelial,Treatment
+-3.7863,-1.1439,Endothelial,Treatment
+-3.5865,0.0836,Endothelial,Treatment
+-2.6872,-0.7151,Endothelial,Treatment
+-4.0565,1.1689,Endothelial,Treatment
+-3.3447,-0.4525,Endothelial,Treatment
+-3.8768,0.0013,Endothelial,Treatment
+-3.8449,-0.4541,Endothelial,Treatment
+-4.0491,-1.0387,Endothelial,Treatment
+-3.9257,0.2925,Endothelial,Treatment
+-4.1251,-1.0498,Endothelial,Treatment
+-3.4563,0.2369,Endothelial,Treatment
+-4.3993,-0.1824,Endothelial,Treatment
+-4.8254,-0.6665,Endothelial,Treatment
+-4.2958,0.7985,Endothelial,Treatment
+-4.3517,0.4161,Endothelial,Treatment
+-4.2961,0.1612,Endothelial,Treatment
+-4.0778,0.5675,Endothelial,Treatment
+-4.2941,-1.0221,Endothelial,Treatment
+-4.7601,-0.3457,Endothelial,Treatment
+-4.687,0.2666,Endothelial,Treatment
+-4.2562,1.5435,Endothelial,Treatment
+-4.9557,0.1324,Endothelial,Treatment
+-4.6204,-0.3207,Endothelial,Treatment
+-3.9222,-1.5115,Endothelial,Treatment
+-3.8697,1.2369,Endothelial,Treatment
+-4.2494,0.1689,Endothelial,Treatment
+-3.4363,-0.1066,Endothelial,Treatment
+-4.3195,-1.4792,Endothelial,Treatment
+-3.6475,-0.0736,Endothelial,Treatment
+-4.557,0.0823,Endothelial,Treatment
+-4.321,-0.3435,Endothelial,Treatment
+-3.6665,-0.8699,Endothelial,Treatment
+-3.424,-0.9085,Endothelial,Treatment
+-4.3645,1.2499,Endothelial,Treatment
+-3.38,0.0634,Endothelial,Treatment
+-4.5173,-0.344,Endothelial,Treatment
+-3.9597,0.0244,Endothelial,Treatment
+-4.05,-0.02,Endothelial,Treatment
+-4.1179,-0.9373,Endothelial,Treatment
+-4.2841,0.5945,Endothelial,Treatment
+-4.7526,-0.1232,Endothelial,Treatment
+-4.4509,0.0724,Endothelial,Treatment
+-4.2137,0.9603,Endothelial,Treatment
+-3.7214,-0.8527,Endothelial,Treatment
+-3.6308,-0.5035,Endothelial,Treatment
+-4.3173,0.204,Endothelial,Treatment
+-4.2705,0.5804,Endothelial,Treatment
+-4.426,-0.4023,Endothelial,Treatment
+-4.361,-0.3677,Endothelial,Treatment
+-3.3954,0.4087,Endothelial,Treatment
+-3.0595,1.474,Endothelial,Treatment
+-4.5669,0.0458,Endothelial,Treatment
+-2.6469,-3.1035,T cell,Control
+-2.3465,-3.2852,T cell,Control
+-2.5785,-2.6919,T cell,Control
+-2.6692,-2.0507,T cell,Control
+-2.5048,-0.7719,T cell,Control
+-2.2483,-2.5513,T cell,Control
+-2.7124,-1.4891,T cell,Control
+-1.3843,-2.4051,T cell,Control
+-2.7407,-2.4611,T cell,Control
+-2.6168,-1.6475,T cell,Control
+-1.5549,-2.536,T cell,Control
+-3.34,-3.2373,T cell,Control
+-1.6217,-1.8097,T cell,Control
+-1.39,-3.6329,T cell,Control
+-1.8341,-1.938,T cell,Control
+-2.9121,-2.6032,T cell,Control
+-1.8494,-2.7936,T cell,Control
+-3.0187,-2.8098,T cell,Control
+-2.18,-2.6943,T cell,Control
+-2.3099,-2.886,T cell,Control
+-2.0218,-2.3105,T cell,Control
+-2.1674,-2.8643,T cell,Control
+-1.9492,-3.8467,T cell,Control
+-1.7376,-2.5984,T cell,Control
+-1.9782,-1.9736,T cell,Control
+-3.074,-3.8811,T cell,Control
+-1.8494,-2.6027,T cell,Control
+-1.9064,-2.8985,T cell,Control
+-1.6346,-1.9919,T cell,Control
+-1.7338,-2.7676,T cell,Control
+-3.1592,-2.0981,T cell,Control
+-1.328,-2.1791,T cell,Control
+-2.4838,-2.1601,T cell,Control
+-1.5267,-1.5848,T cell,Control
+-2.4819,-2.7453,T cell,Control
+-1.589,-2.5608,T cell,Control
+-2.6145,-2.3286,T cell,Control
+-1.6817,-2.5409,T cell,Control
+-1.8792,-2.7662,T cell,Control
+-1.1869,-3.1835,T cell,Control
+-2.323,-2.5909,T cell,Control
+-1.5166,-3.5714,T cell,Control
+-2.7207,-3.9226,T cell,Control
+-1.982,-3.325,T cell,Control
+-2.2115,-2.1682,T cell,Control
+-2.3528,-2.4477,T cell,Control
+-2.1646,-2.1612,T cell,Control
+-1.7387,-3.0478,T cell,Control
+-2.0928,-1.9196,T cell,Control
+-1.7836,-3.5061,T cell,Control
+-1.6394,-3.3031,T cell,Control
+-1.2231,-1.9324,T cell,Control
+-1.8406,-2.4959,T cell,Control
+-2.115,-2.157,T cell,Control
+-2.2039,-2.445,T cell,Control
+-1.5204,-2.9633,T cell,Control
+-2.3389,-3.3744,T cell,Control
+-2.5855,-3.7865,T cell,Control
+-1.5986,-1.4223,T cell,Control
+-1.2161,-3.655,T cell,Control
+-1.6013,-1.6737,T cell,Control
+-2.2512,-2.5321,T cell,Control
+-3.1043,-2.4247,T cell,Control
+-2.585,-2.4683,T cell,Control
+-2.8587,-2.2452,T cell,Control
+-1.4365,-3.1071,T cell,Control
+-2.6253,-3.9995,T cell,Control
+-2.1465,-2.9761,T cell,Control
+-2.8531,-2.3036,T cell,Control
+-2.2475,-3.2973,T cell,Control
+-2.305,-1.9017,T cell,Control
+-1.6684,-2.6826,T cell,Control
+-1.6595,-3.3527,T cell,Control
+-1.9822,-2.5023,T cell,Control
+-2.2584,-2.315,T cell,Control
+-2.4292,-2.2667,T cell,Control
+-1.6965,-4.4942,T cell,Control
+-1.3453,-4.579,T cell,Control
+-2.3388,-1.9316,T cell,Control
+-2.1745,-3.5511,T cell,Control
+-2.6016,-1.9306,T cell,Control
+-3.0568,-1.8642,T cell,Control
+-2.0303,-3.3731,T cell,Control
+-2.3207,-3.2593,T cell,Control
+-1.5236,-2.122,T cell,Control
+-2.9455,-2.8604,T cell,Control
+-2.4748,-1.7573,T cell,Control
+-2.7426,-1.5553,T cell,Control
+-2.0183,-3.3533,T cell,Control
+-2.3725,-3.1191,T cell,Control
+-2.701,-2.5364,T cell,Control
+-2.6754,-4.0153,T cell,Control
+-2.2088,-3.7699,T cell,Control
+-2.4137,-3.189,T cell,Control
+-2.4792,-1.2975,T cell,Control
+-1.969,-2.4386,T cell,Control
+-2.977,-3.0232,T cell,Control
+-1.8816,-3.264,T cell,Control
+-1.5006,-3.3798,T cell,Control
+-2.1575,-2.979,T cell,Control
+-1.9096,-3.0144,T cell,Control
+-2.149,-2.7516,T cell,Control
+-2.4039,-2.2828,T cell,Control
+-1.8689,-2.6557,T cell,Control
+-2.2368,-2.0803,T cell,Control
+-2.1297,-2.7974,T cell,Control
+-1.9424,-1.4953,T cell,Control
+-2.7372,-2.0977,T cell,Control
+-3.0412,-2.4568,T cell,Control
+-1.1337,-2.2804,T cell,Control
+-1.9062,-2.9624,T cell,Treatment
+-1.9829,-2.7619,T cell,Treatment
+-2.4323,-2.7865,T cell,Treatment
+-1.8909,-3.0968,T cell,Treatment
+-2.4435,-3.4822,T cell,Treatment
+-1.7851,-2.2436,T cell,Treatment
+-1.8726,-1.9707,T cell,Treatment
+-1.9517,-2.3433,T cell,Treatment
+-1.8329,-2.6576,T cell,Treatment
+-2.292,-1.1589,T cell,Treatment
+-2.2486,-3.0309,T cell,Treatment
+-1.7613,-2.4344,T cell,Treatment
+-2.7726,-1.8683,T cell,Treatment
+-2.0518,-3.3202,T cell,Treatment
+-1.3462,-2.1914,T cell,Treatment
+-2.6955,-1.4429,T cell,Treatment
+-1.6377,-2.6047,T cell,Treatment
+-1.1254,-2.4945,T cell,Treatment
+-2.0154,-3.0273,T cell,Treatment
+-1.68,-2.2883,T cell,Treatment
+-1.9919,-3.1116,T cell,Treatment
+-1.9285,-2.6434,T cell,Treatment
+-2.7334,-3.5548,T cell,Treatment
+-1.6892,-4.2893,T cell,Treatment
+-1.887,-2.9088,T cell,Treatment
+-1.2805,-2.9188,T cell,Treatment
+-1.6373,-2.8561,T cell,Treatment
+-1.9374,-2.1191,T cell,Treatment
+-2.2544,-1.9503,T cell,Treatment
+-2.5465,-2.4066,T cell,Treatment
+-1.4925,-2.1691,T cell,Treatment
+-0.946,-3.0943,T cell,Treatment
+-2.7585,-3.2444,T cell,Treatment
+-1.6368,-2.2744,T cell,Treatment
+-1.9438,-3.328,T cell,Treatment
+-1.5782,-3.3941,T cell,Treatment
+-1.3626,-0.7407,T cell,Treatment
+-1.7985,-2.2191,T cell,Treatment
+-2.2711,-3.7747,T cell,Treatment
+-2.3315,-3.3085,T cell,Treatment
+-2.7959,-1.4785,T cell,Treatment
+-1.8499,-2.3513,T cell,Treatment
+-2.17,-2.7104,T cell,Treatment
+-1.4695,-2.6191,T cell,Treatment
+-1.7081,-2.7255,T cell,Treatment
+-2.1882,-3.5126,T cell,Treatment
+-3.0878,-2.7681,T cell,Treatment
+-1.9689,-3.4341,T cell,Treatment
+-2.019,-2.5631,T cell,Treatment
+-3.1858,-3.1929,T cell,Treatment
+-1.776,-2.3465,T cell,Treatment
+-2.6345,-2.4951,T cell,Treatment
+-1.4377,-2.093,T cell,Treatment
+-2.0524,-2.9023,T cell,Treatment
+-2.3461,-2.294,T cell,Treatment
+-1.8927,-2.189,T cell,Treatment
+-1.9275,-2.0659,T cell,Treatment
+-1.948,-2.088,T cell,Treatment
+-1.521,-3.121,T cell,Treatment
+-2.9945,-1.5948,T cell,Treatment
+-1.8588,-3.7125,T cell,Treatment
+-2.3926,-2.0964,T cell,Treatment
+-2.1538,-2.9309,T cell,Treatment
+-1.2295,-3.2788,T cell,Treatment
+-2.439,-2.4607,T cell,Treatment
+-1.7852,-2.2755,T cell,Treatment
+-1.4988,-2.469,T cell,Treatment
+-1.7308,-2.7666,T cell,Treatment
+-1.9655,-2.5282,T cell,Treatment
+-1.8817,-2.0959,T cell,Treatment
+-1.6947,-2.5693,T cell,Treatment
+-2.445,-2.5541,T cell,Treatment
+-2.0154,-2.4725,T cell,Treatment
+-0.7864,-2.9385,T cell,Treatment
+-1.7677,-1.9036,T cell,Treatment
+-1.9461,-1.0785,T cell,Treatment
+-2.2079,-2.3874,T cell,Treatment
+-2.4393,-2.8266,T cell,Treatment
+-1.8631,-2.048,T cell,Treatment
+-1.8245,-1.7797,T cell,Treatment
+-2.0522,-2.814,T cell,Treatment
+-0.5128,-2.3418,T cell,Treatment
+-2.3957,-3.0493,T cell,Treatment
+-2.5185,-1.9893,T cell,Treatment
+-2.2004,-2.5153,T cell,Treatment
+-2.0349,-2.1226,T cell,Treatment
+-2.4657,-3.2972,T cell,Treatment
+-1.8766,-2.2075,T cell,Treatment
+-1.8171,-3.1242,T cell,Treatment
+-1.6274,-3.0816,T cell,Treatment
+-2.2868,-3.2116,T cell,Treatment
+-1.2844,-2.1864,T cell,Treatment
+-1.6673,-1.7874,T cell,Treatment
+-0.453,-3.7091,T cell,Treatment
+-2.4061,-2.9986,T cell,Treatment
+-2.468,-3.2985,T cell,Treatment
+-2.1648,-3.3889,T cell,Treatment
+-1.8157,-2.5645,T cell,Treatment
+-1.7354,-2.2681,T cell,Treatment
+-1.6683,-2.8408,T cell,Treatment
+-0.8334,-2.4457,T cell,Treatment
+-3.0244,-3.2496,T cell,Treatment
+-2.9573,-2.5868,T cell,Treatment
+-2.067,-2.9026,T cell,Treatment
+-0.894,-2.2412,T cell,Treatment
+-1.6006,-3.2033,T cell,Treatment
+-2.5495,-2.5742,T cell,Treatment
+-1.9048,-3.8047,T cell,Treatment
+-2.0992,-2.5889,T cell,Treatment
+-2.1183,-3.1268,T cell,Treatment
+1.7033,-2.713,B cell,Control
+2.0499,-2.205,B cell,Control
+2.5945,-2.7894,B cell,Control
+1.7491,-2.3136,B cell,Control
+2.336,-2.8803,B cell,Control
+2.4347,-1.9613,B cell,Control
+2.7104,-1.4422,B cell,Control
+1.5235,-2.589,B cell,Control
+2.0062,-2.6618,B cell,Control
+1.6429,-3.5637,B cell,Control
+2.051,-3.0975,B cell,Control
+2.0473,-3.1142,B cell,Control
+1.3952,-2.4458,B cell,Control
+2.083,-2.2215,B cell,Control
+3.2022,-2.4178,B cell,Control
+2.2668,-3.2985,B cell,Control
+1.2922,-1.5692,B cell,Control
+1.4921,-3.2766,B cell,Control
+1.9785,-2.6567,B cell,Control
+1.5036,-2.7963,B cell,Control
+2.6762,-3.122,B cell,Control
+1.2335,-1.9854,B cell,Control
+2.2708,-3.0014,B cell,Control
+1.1298,-3.0821,B cell,Control
+1.9699,-1.8404,B cell,Control
+1.4299,-2.653,B cell,Control
+2.3713,-4.1459,B cell,Control
+2.5686,-3.3667,B cell,Control
+2.1826,-2.4377,B cell,Control
+2.5965,-2.24,B cell,Control
+0.6925,-3.1082,B cell,Control
+2.076,-2.7248,B cell,Control
+2.2627,-2.085,B cell,Control
+2.3346,-2.7374,B cell,Control
+0.9845,-2.8941,B cell,Control
+2.229,-3.3069,B cell,Control
+2.3472,-2.0076,B cell,Control
+2.0698,-4.5895,B cell,Control
+1.2971,-1.3721,B cell,Control
+1.6994,-3.8878,B cell,Control
+2.6794,-2.5894,B cell,Control
+2.6077,-2.4181,B cell,Control
+2.2522,-2.3621,B cell,Control
+2.3836,-1.1177,B cell,Control
+2.5341,-3.6253,B cell,Control
+2.2457,-1.8561,B cell,Control
+2.6615,-2.8754,B cell,Control
+2.6407,-1.995,B cell,Control
+3.4149,-3.0856,B cell,Control
+1.7209,-2.7971,B cell,Control
+1.7304,-3.1766,B cell,Control
+0.4805,-2.8806,B cell,Control
+2.2031,-2.9187,B cell,Control
+3.0645,-2.5894,B cell,Control
+2.7101,-2.4282,B cell,Control
+2.4545,-2.4166,B cell,Control
+2.7528,-2.5617,B cell,Control
+2.2729,-2.36,B cell,Control
+1.8414,-2.3348,B cell,Control
+3.2289,-2.7738,B cell,Control
+2.2307,-1.7805,B cell,Control
+2.6271,-2.5905,B cell,Control
+0.6891,-2.2622,B cell,Control
+0.7793,-1.6426,B cell,Control
+2.0932,-1.9483,B cell,Control
+1.5038,-3.6072,B cell,Control
+2.1434,-2.6199,B cell,Control
+1.7297,-2.543,B cell,Control
+3.5221,-2.0556,B cell,Control
+2.5772,-2.0495,B cell,Control
+2.8137,-2.7216,B cell,Control
+0.8699,-2.7207,B cell,Control
+2.4465,-3.2284,B cell,Control
+1.903,-3.0477,B cell,Control
+2.8261,-2.1109,B cell,Control
+2.3583,-2.194,B cell,Control
+1.9795,-2.4697,B cell,Control
+1.3481,-4.0193,B cell,Control
+2.0825,-2.3875,B cell,Control
+2.6651,-1.5767,B cell,Control
+2.8635,-3.2468,B cell,Control
+1.8063,-2.2859,B cell,Control
+3.3925,-1.636,B cell,Control
+2.6157,-2.8501,B cell,Control
+1.5142,-2.0853,B cell,Control
+1.3946,-2.7531,B cell,Control
+1.9369,-1.5627,B cell,Control
+1.8049,-4.1836,B cell,Control
+2.2774,-3.0524,B cell,Control
+2.0234,-2.6544,B cell,Control
+1.8495,-2.0844,B cell,Control
+1.1569,-2.9341,B cell,Control
+2.3762,-2.9972,B cell,Control
+1.1152,-2.1635,B cell,Control
+2.6177,-2.6273,B cell,Control
+0.9215,-2.1392,B cell,Control
+1.0871,-2.3974,B cell,Control
+1.5119,-3.352,B cell,Control
+1.7569,-2.7172,B cell,Control
+1.6457,-2.2154,B cell,Control
+1.7547,-1.961,B cell,Control
+2.1546,-3.0515,B cell,Control
+1.5237,-3.6689,B cell,Control
+2.1599,-2.8286,B cell,Control
+0.6953,-2.9463,B cell,Control
+1.5044,-1.5739,B cell,Control
+1.0635,-3.535,B cell,Control
+2.6105,-1.7162,B cell,Control
+1.5903,-3.0089,B cell,Control
+2.3389,-4.1107,B cell,Control
+0.9763,-2.7806,B cell,Treatment
+2.8524,-2.8813,B cell,Treatment
+2.0555,-1.8611,B cell,Treatment
+3.1588,-2.973,B cell,Treatment
+1.9907,-1.4137,B cell,Treatment
+1.1628,-1.9301,B cell,Treatment
+1.4399,-2.5315,B cell,Treatment
+1.8666,-3.2208,B cell,Treatment
+1.4593,-2.4184,B cell,Treatment
+2.5475,-2.6824,B cell,Treatment
+2.0386,-2.2268,B cell,Treatment
+1.4656,-2.1173,B cell,Treatment
+2.4506,-0.9057,B cell,Treatment
+1.7931,-2.8958,B cell,Treatment
+2.4229,-2.0657,B cell,Treatment
+1.7057,-2.8601,B cell,Treatment
+2.2976,-3.136,B cell,Treatment
+1.7742,-2.5398,B cell,Treatment
+2.5478,-2.9911,B cell,Treatment
+0.9867,-3.8439,B cell,Treatment
+1.3073,-3.4516,B cell,Treatment
+1.915,-3.3708,B cell,Treatment
+1.6135,-3.1012,B cell,Treatment
+1.7577,-1.7384,B cell,Treatment
+2.3641,-2.5876,B cell,Treatment
+1.7464,-2.8797,B cell,Treatment
+2.1803,-2.2184,B cell,Treatment
+1.5008,-2.5744,B cell,Treatment
+0.8826,-2.4605,B cell,Treatment
+2.4192,-2.7801,B cell,Treatment
+2.9991,-3.1709,B cell,Treatment
+2.1196,-2.6214,B cell,Treatment
+1.9448,-2.6724,B cell,Treatment
+2.0589,-2.0469,B cell,Treatment
+2.7578,-2.5995,B cell,Treatment
+2.4484,-3.0542,B cell,Treatment
+2.4213,-3.0934,B cell,Treatment
+2.5999,-1.1612,B cell,Treatment
+1.9329,-4.0232,B cell,Treatment
+1.6986,-1.7974,B cell,Treatment
+2.3042,-2.4363,B cell,Treatment
+2.5548,-2.2832,B cell,Treatment
+2.6697,-2.0005,B cell,Treatment
+2.8369,-2.3649,B cell,Treatment
+2.4979,-2.7977,B cell,Treatment
+1.6692,-1.4887,B cell,Treatment
+2.1189,-2.0749,B cell,Treatment
+2.0681,-2.9793,B cell,Treatment
+2.006,-1.6647,B cell,Treatment
+2.3054,-3.7105,B cell,Treatment
+1.8816,-1.4396,B cell,Treatment
+1.8824,-3.7684,B cell,Treatment
+3.0412,-2.1545,B cell,Treatment
+1.9615,-2.8395,B cell,Treatment
+2.5953,-2.9504,B cell,Treatment
+2.6315,-2.2456,B cell,Treatment
+2.1346,-2.5035,B cell,Treatment
+1.9038,-1.9184,B cell,Treatment
+1.5241,-3.6523,B cell,Treatment
+2.3379,-2.1878,B cell,Treatment
+2.2641,-2.3331,B cell,Treatment
+1.8237,-2.0862,B cell,Treatment
+1.9749,-2.9147,B cell,Treatment
+1.8285,-1.2847,B cell,Treatment
+1.0458,-2.2732,B cell,Treatment
+1.0765,-2.6684,B cell,Treatment
+1.7615,-3.9533,B cell,Treatment
+2.214,-2.8451,B cell,Treatment
+0.8454,-2.0524,B cell,Treatment
+2.7893,-1.6295,B cell,Treatment
+2.1974,-2.5681,B cell,Treatment
+2.7305,-1.5045,B cell,Treatment
+2.6235,-3.2101,B cell,Treatment
+2.1107,-2.3124,B cell,Treatment
+1.0047,-2.293,B cell,Treatment
+3.2501,-2.1821,B cell,Treatment
+2.8104,-2.4792,B cell,Treatment
+1.9597,-2.3502,B cell,Treatment
+1.5513,-3.2245,B cell,Treatment
+2.6965,-1.7061,B cell,Treatment
+1.4549,-1.9689,B cell,Treatment
+1.9522,-2.3772,B cell,Treatment
+2.2531,-1.9517,B cell,Treatment
+2.0455,-1.6815,B cell,Treatment
+2.1702,-2.1924,B cell,Treatment
+1.5417,-1.1949,B cell,Treatment
+2.2584,-2.1346,B cell,Treatment
+1.1155,-3.1328,B cell,Treatment
+2.6808,-2.4116,B cell,Treatment
+0.9474,-1.9232,B cell,Treatment
+1.7009,-1.6807,B cell,Treatment
+1.9517,-2.465,B cell,Treatment
+2.6484,-3.1814,B cell,Treatment
+1.4539,-2.7258,B cell,Treatment
+2.4549,-3.4631,B cell,Treatment
+1.0826,-2.0627,B cell,Treatment
+1.6684,-2.853,B cell,Treatment
+0.9788,-3.0394,B cell,Treatment
+1.9958,-1.9933,B cell,Treatment
+1.5758,-1.5208,B cell,Treatment
+1.6235,-3.0421,B cell,Treatment
+2.8455,-2.4606,B cell,Treatment
+1.6964,-2.6989,B cell,Treatment
+2.7442,-1.645,B cell,Treatment
+1.5508,-2.6257,B cell,Treatment
+2.0496,-3.2391,B cell,Treatment
+1.9694,-2.5946,B cell,Treatment
+2.6271,-1.8132,B cell,Treatment
+1.8189,-2.7371,B cell,Treatment
+2.3654,-2.9784,B cell,Treatment

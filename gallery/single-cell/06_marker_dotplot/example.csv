@@ -1,0 +1,73 @@
+celltype,gene,module,expression_z,pct_expr
+Myeloid,Gene1,Myeloid,1.835,90.2
+Myeloid,Gene2,Myeloid,1.212,67.7
+Myeloid,Gene3,Neutrophil,0.129,47.0
+Myeloid,Gene4,Neutrophil,0.206,46.0
+Myeloid,Gene5,Fibroblast,-0.334,55.8
+Myeloid,Gene6,Fibroblast,-0.873,8.0
+Myeloid,Gene7,Endothelial,0.065,40.0
+Myeloid,Gene8,Endothelial,-0.458,28.9
+Myeloid,Gene9,T cell,-0.343,28.8
+Myeloid,Gene10,T cell,-0.522,35.5
+Myeloid,Gene11,B cell,-0.853,18.1
+Myeloid,Gene12,B cell,-0.589,18.8
+Neutrophil,Gene1,Myeloid,-0.619,30.5
+Neutrophil,Gene2,Myeloid,-0.61,27.6
+Neutrophil,Gene3,Neutrophil,1.592,79.6
+Neutrophil,Gene4,Neutrophil,1.876,100.0
+Neutrophil,Gene5,Fibroblast,-0.636,33.0
+Neutrophil,Gene6,Fibroblast,-0.546,34.3
+Neutrophil,Gene7,Endothelial,0.176,53.5
+Neutrophil,Gene8,Endothelial,-1.159,19.6
+Neutrophil,Gene9,T cell,0.043,44.3
+Neutrophil,Gene10,T cell,-0.052,38.2
+Neutrophil,Gene11,B cell,-1.044,20.0
+Neutrophil,Gene12,B cell,-1.153,14.3
+Fibroblast,Gene1,Myeloid,0.065,31.3
+Fibroblast,Gene2,Myeloid,-0.962,12.7
+Fibroblast,Gene3,Neutrophil,-0.475,30.2
+Fibroblast,Gene4,Neutrophil,0.11,55.4
+Fibroblast,Gene5,Fibroblast,1.798,91.1
+Fibroblast,Gene6,Fibroblast,1.757,82.0
+Fibroblast,Gene7,Endothelial,-0.107,33.4
+Fibroblast,Gene8,Endothelial,-0.116,51.6
+Fibroblast,Gene9,T cell,-0.366,34.4
+Fibroblast,Gene10,T cell,-0.29,14.9
+Fibroblast,Gene11,B cell,-0.329,35.9
+Fibroblast,Gene12,B cell,-0.47,38.9
+Endothelial,Gene1,Myeloid,-0.48,23.9
+Endothelial,Gene2,Myeloid,-0.507,32.9
+Endothelial,Gene3,Neutrophil,-0.404,36.2
+Endothelial,Gene4,Neutrophil,-0.034,35.5
+Endothelial,Gene5,Fibroblast,-0.38,45.8
+Endothelial,Gene6,Fibroblast,-1.144,17.8
+Endothelial,Gene7,Endothelial,1.366,76.2
+Endothelial,Gene8,Endothelial,1.238,74.6
+Endothelial,Gene9,T cell,0.287,42.0
+Endothelial,Gene10,T cell,-0.918,11.6
+Endothelial,Gene11,B cell,0.241,47.3
+Endothelial,Gene12,B cell,-0.46,30.3
+T cell,Gene1,Myeloid,-0.828,22.4
+T cell,Gene2,Myeloid,0.533,69.5
+T cell,Gene3,Neutrophil,-0.791,30.4
+T cell,Gene4,Neutrophil,-0.783,11.2
+T cell,Gene5,Fibroblast,-0.042,53.2
+T cell,Gene6,Fibroblast,-0.032,40.5
+T cell,Gene7,Endothelial,-0.517,38.1
+T cell,Gene8,Endothelial,-0.293,34.5
+T cell,Gene9,T cell,0.952,69.7
+T cell,Gene10,T cell,2.032,86.2
+T cell,Gene11,B cell,-0.194,42.8
+T cell,Gene12,B cell,-0.15,48.2
+B cell,Gene1,Myeloid,-0.728,13.9
+B cell,Gene2,Myeloid,-0.663,35.5
+B cell,Gene3,Neutrophil,-0.667,22.8
+B cell,Gene4,Neutrophil,-1.179,29.6
+B cell,Gene5,Fibroblast,-0.12,48.2
+B cell,Gene6,Fibroblast,-0.063,48.0
+B cell,Gene7,Endothelial,-0.548,30.0
+B cell,Gene8,Endothelial,-0.621,50.6
+B cell,Gene9,T cell,-0.228,35.6
+B cell,Gene10,T cell,-0.264,30.3
+B cell,Gene11,B cell,2.202,94.8
+B cell,Gene12,B cell,1.8,98.5

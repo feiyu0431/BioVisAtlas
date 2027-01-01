@@ -1,0 +1,21 @@
+group,source,target,weight
+Control,Myeloid,Fibroblast,0.35
+Control,Myeloid,Endothelial,0.077
+Control,Myeloid,T cell,0.493
+Control,Neutrophil,Fibroblast,0.582
+Control,Neutrophil,Endothelial,0.143
+Control,Neutrophil,T cell,0.507
+Control,Fibroblast,Endothelial,0.194
+Control,Fibroblast,T cell,0.763
+Control,Endothelial,Fibroblast,0.755
+Control,Endothelial,T cell,0.398
+Treatment,Myeloid,Fibroblast,0.871
+Treatment,Myeloid,Endothelial,0.882
+Treatment,Myeloid,T cell,0.134
+Treatment,Neutrophil,Fibroblast,0.344
+Treatment,Neutrophil,Endothelial,0.548
+Treatment,Neutrophil,T cell,0.095
+Treatment,Fibroblast,Endothelial,0.357
+Treatment,Fibroblast,T cell,0.25
+Treatment,Endothelial,Fibroblast,0.858
+Treatment,Endothelial,T cell,0.382

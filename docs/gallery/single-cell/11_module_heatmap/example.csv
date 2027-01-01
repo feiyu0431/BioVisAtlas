@@ -1,0 +1,145 @@
+celltype,group,module,feature,z
+Myeloid,Control,Immune,Program 1,-0.7
+Myeloid,Control,Immune,Program 2,-0.795
+Myeloid,Control,Immune,Program 3,-1.387
+Myeloid,Control,Immune,Program 4,1.226
+Myeloid,Control,Vascular,Program 1,1.097
+Myeloid,Control,Vascular,Program 2,0.481
+Myeloid,Control,Vascular,Program 3,-0.717
+Myeloid,Control,Vascular,Program 4,1.449
+Myeloid,Control,Metabolic,Program 1,-0.281
+Myeloid,Control,Metabolic,Program 2,-0.215
+Myeloid,Control,Metabolic,Program 3,1.15
+Myeloid,Control,Metabolic,Program 4,0.527
+Myeloid,Treatment,Immune,Program 1,2.361
+Myeloid,Treatment,Immune,Program 2,0.799
+Myeloid,Treatment,Immune,Program 3,0.282
+Myeloid,Treatment,Immune,Program 4,0.111
+Myeloid,Treatment,Vascular,Program 1,-0.878
+Myeloid,Treatment,Vascular,Program 2,0.377
+Myeloid,Treatment,Vascular,Program 3,1.516
+Myeloid,Treatment,Vascular,Program 4,1.079
+Myeloid,Treatment,Metabolic,Program 1,0.616
+Myeloid,Treatment,Metabolic,Program 2,-0.196
+Myeloid,Treatment,Metabolic,Program 3,0.781
+Myeloid,Treatment,Metabolic,Program 4,1.41
+Neutrophil,Control,Immune,Program 1,0.345
+Neutrophil,Control,Immune,Program 2,0.133
+Neutrophil,Control,Immune,Program 3,-0.638
+Neutrophil,Control,Immune,Program 4,0.694
+Neutrophil,Control,Vascular,Program 1,-2.506
+Neutrophil,Control,Vascular,Program 2,0.306
+Neutrophil,Control,Vascular,Program 3,2.056
+Neutrophil,Control,Vascular,Program 4,-1.207
+Neutrophil,Control,Metabolic,Program 1,-0.193
+Neutrophil,Control,Metabolic,Program 2,-0.006
+Neutrophil,Control,Metabolic,Program 3,-0.37
+Neutrophil,Control,Metabolic,Program 4,0.829
+Neutrophil,Treatment,Immune,Program 1,0.978
+Neutrophil,Treatment,Immune,Program 2,0.722
+Neutrophil,Treatment,Immune,Program 3,1.238
+Neutrophil,Treatment,Immune,Program 4,0.613
+Neutrophil,Treatment,Vascular,Program 1,3.144
+Neutrophil,Treatment,Vascular,Program 2,0.721
+Neutrophil,Treatment,Vascular,Program 3,0.756
+Neutrophil,Treatment,Vascular,Program 4,-0.768
+Neutrophil,Treatment,Metabolic,Program 1,0.165
+Neutrophil,Treatment,Metabolic,Program 2,1.518
+Neutrophil,Treatment,Metabolic,Program 3,-0.468
+Neutrophil,Treatment,Metabolic,Program 4,-1.126
+Fibroblast,Control,Immune,Program 1,0.026
+Fibroblast,Control,Immune,Program 2,1.097
+Fibroblast,Control,Immune,Program 3,0.034
+Fibroblast,Control,Immune,Program 4,-0.269
+Fibroblast,Control,Vascular,Program 1,-1.487
+Fibroblast,Control,Vascular,Program 2,0.362
+Fibroblast,Control,Vascular,Program 3,0.529
+Fibroblast,Control,Vascular,Program 4,-1.425
+Fibroblast,Control,Metabolic,Program 1,0.908
+Fibroblast,Control,Metabolic,Program 2,0.613
+Fibroblast,Control,Metabolic,Program 3,0.906
+Fibroblast,Control,Metabolic,Program 4,0.467
+Fibroblast,Treatment,Immune,Program 1,1.123
+Fibroblast,Treatment,Immune,Program 2,1.017
+Fibroblast,Treatment,Immune,Program 3,1.295
+Fibroblast,Treatment,Immune,Program 4,-0.855
+Fibroblast,Treatment,Vascular,Program 1,-0.601
+Fibroblast,Treatment,Vascular,Program 2,0.011
+Fibroblast,Treatment,Vascular,Program 3,0.496
+Fibroblast,Treatment,Vascular,Program 4,0.911
+Fibroblast,Treatment,Metabolic,Program 1,0.86
+Fibroblast,Treatment,Metabolic,Program 2,1.494
+Fibroblast,Treatment,Metabolic,Program 3,1.519
+Fibroblast,Treatment,Metabolic,Program 4,-0.098
+Endothelial,Control,Immune,Program 1,0.191
+Endothelial,Control,Immune,Program 2,-0.678
+Endothelial,Control,Immune,Program 3,-0.151
+Endothelial,Control,Immune,Program 4,0.257
+Endothelial,Control,Vascular,Program 1,-2.727
+Endothelial,Control,Vascular,Program 2,1.929
+Endothelial,Control,Vascular,Program 3,0.453
+Endothelial,Control,Vascular,Program 4,-0.477
+Endothelial,Control,Metabolic,Program 1,1.542
+Endothelial,Control,Metabolic,Program 2,-0.278
+Endothelial,Control,Metabolic,Program 3,0.106
+Endothelial,Control,Metabolic,Program 4,-0.39
+Endothelial,Treatment,Immune,Program 1,1.922
+Endothelial,Treatment,Immune,Program 2,0.516
+Endothelial,Treatment,Immune,Program 3,0.72
+Endothelial,Treatment,Immune,Program 4,1.563
+Endothelial,Treatment,Vascular,Program 1,1.068
+Endothelial,Treatment,Vascular,Program 2,0.557
+Endothelial,Treatment,Vascular,Program 3,1.488
+Endothelial,Treatment,Vascular,Program 4,2.631
+Endothelial,Treatment,Metabolic,Program 1,0.854
+Endothelial,Treatment,Metabolic,Program 2,0.693
+Endothelial,Treatment,Metabolic,Program 3,0.737
+Endothelial,Treatment,Metabolic,Program 4,1.648
+T cell,Control,Immune,Program 1,-0.479
+T cell,Control,Immune,Program 2,-0.223
+T cell,Control,Immune,Program 3,-1.23
+T cell,Control,Immune,Program 4,-0.947
+T cell,Control,Vascular,Program 1,-0.414
+T cell,Control,Vascular,Program 2,-0.045
+T cell,Control,Vascular,Program 3,1.415
+T cell,Control,Vascular,Program 4,0.429
+T cell,Control,Metabolic,Program 1,-0.73
+T cell,Control,Metabolic,Program 2,-0.582
+T cell,Control,Metabolic,Program 3,1.1
+T cell,Control,Metabolic,Program 4,0.901
+T cell,Treatment,Immune,Program 1,0.623
+T cell,Treatment,Immune,Program 2,0.246
+T cell,Treatment,Immune,Program 3,1.5
+T cell,Treatment,Immune,Program 4,-0.195
+T cell,Treatment,Vascular,Program 1,0.914
+T cell,Treatment,Vascular,Program 2,2.418
+T cell,Treatment,Vascular,Program 3,0.764
+T cell,Treatment,Vascular,Program 4,-0.02
+T cell,Treatment,Metabolic,Program 1,0.928
+T cell,Treatment,Metabolic,Program 2,0.224
+T cell,Treatment,Metabolic,Program 3,-0.515
+T cell,Treatment,Metabolic,Program 4,1.161
+B cell,Control,Immune,Program 1,0.894
+B cell,Control,Immune,Program 2,-0.249
+B cell,Control,Immune,Program 3,-0.302
+B cell,Control,Immune,Program 4,-0.769
+B cell,Control,Vascular,Program 1,-0.12
+B cell,Control,Vascular,Program 2,-0.45
+B cell,Control,Vascular,Program 3,-0.809
+B cell,Control,Vascular,Program 4,1.514
+B cell,Control,Metabolic,Program 1,0.373
+B cell,Control,Metabolic,Program 2,0.458
+B cell,Control,Metabolic,Program 3,0.707
+B cell,Control,Metabolic,Program 4,0.617
+B cell,Treatment,Immune,Program 1,0.27
+B cell,Treatment,Immune,Program 2,0.818
+B cell,Treatment,Immune,Program 3,0.385
+B cell,Treatment,Immune,Program 4,0.951
+B cell,Treatment,Vascular,Program 1,0.873
+B cell,Treatment,Vascular,Program 2,0.294
+B cell,Treatment,Vascular,Program 3,-0.463
+B cell,Treatment,Vascular,Program 4,0.717
+B cell,Treatment,Metabolic,Program 1,0.437
+B cell,Treatment,Metabolic,Program 2,-0.912
+B cell,Treatment,Metabolic,Program 3,1.006
+B cell,Treatment,Metabolic,Program 4,1.372

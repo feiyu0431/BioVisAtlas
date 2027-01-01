@@ -5,7 +5,7 @@ Publication-ready visualization for multi-omics data.
 R 为主（ggplot2）+ Python 补充（matplotlib/seaborn）。一套统一主题 + 期刊配色，
 覆盖转录组 / 蛋白组 / 单细胞 / 富集与临床统计的常用图。
 
-> 当前状态：**架构骨架已就绪**，绘图函数为脚手架（签名与文档已定义，实现待填充）。
+> 当前状态：**架构骨架已就绪，单细胞绘图素材库 v0.1.0 已加入。** R 包的正式绘图函数仍为脚手架；独立模板包含源码及合成示例。
 > 详见 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)。
 
 ## 目录结构
@@ -13,8 +13,29 @@ R 为主（ggplot2）+ Python 补充（matplotlib/seaborn）。一套统一主�
 ```
 R/          R 包源码（biovisatlas）：主题 / 配色 / 绘图模块
 python/     Python 补充库（biovisatlas）：与 R 对齐的配色主题与绘图函数
-docs/       架构说明与扩展规范
+docs/       架构文档与静态交互网站（GitHub Pages）
+gallery/    单细胞绘图模板与配色库（源码）
+website/    静态网站构建脚本
 ```
+
+## 交互式单细胞绘图库
+
+**[在线浏览 BioVisAtlas](https://biovisatlas-gallery.loyal-mesa-2333.chatgpt.site)**（当前托管版本为所有者私有访问）。
+
+- [单细胞模板索引](gallery/single-cell/README.md)：18 类模板、合成 CSV、R 绘图脚本及使用说明。
+- [配色库](gallery/palettes/README.md)：15 套基础色板、4 种 Figure 级配色主题。
+- [完整素材库 ZIP](docs/BioVisAtlas_SingleCell_v0.1.0.zip)。
+- [网站维护及 GitHub Pages 部署](website/README.md)。GitHub Pages 需在仓库 Settings → Pages 选择 main /docs 启用后方可访问。
+
+从仓库根目录运行：
+
+```bash
+cd gallery
+Rscript install_dependencies.R
+Rscript single-cell/01_umap/plot.R
+```
+
+所有示例均为合成数据；浏览器预览并非 R 实际渲染，R 模板仍需运行测试。
 
 ## 基础层（已实现，所有图表共享）
 

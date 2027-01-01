@@ -20,7 +20,7 @@ website/    静态网站构建脚本
 
 ## 交互式单细胞绘图库
 
-**[在线浏览 BioVisAtlas](https://biovisatlas-gallery.loyal-mesa-2333.chatgpt.site)**（当前托管版本为所有者私有访问）。
+**[在线浏览 BioVisAtlas](https://feiyu0431.github.io/BioVisAtlas/)**（GitHub Pages 公开站点）。
 
 - [单细胞模板索引](gallery/single-cell/README.md)：18 类模板、合成 CSV、R 绘图脚本及使用说明。
 - [配色库](gallery/palettes/README.md)：15 套基础色板、4 种 Figure 级配色主题。
@@ -35,7 +35,7 @@ Rscript install_dependencies.R
 Rscript single-cell/01_umap/plot.R
 ```
 
-所有示例均为合成数据；浏览器预览并非 R 实际渲染，R 模板仍需运行测试。
+所有示例均为合成数据。18 类模板 × 4 种 Figure 配色已由 GitHub Actions 在 R 4.3.3 中成功运行，网页加载实际 R 输出的无损图像，并提供每种主题的原始 PDF 合集。查看 [R 渲染清单](docs/previews/manifest.json) 和 [运行记录](https://github.com/feiyu0431/BioVisAtlas/actions/runs/53145504193)。
 
 ## 基础层（已实现，所有图表共享）
 
